@@ -12,6 +12,36 @@
       "siteUrl": "https://www.appinn.com",
       "articles": [
         {
+          "id": "https://www.appinn.com/nodewarden-update-1/",
+          "author": "青小蛙",
+          "description": "今年 2 月，青小蛙介绍过一款非常有意思的开源密码管理器 NodeWarden，它可以直接部署在 Cloudflare Workers 上，无需服务器，就能拥有一个兼容 Bitwarden 的私人密码库。 9 个月过去了，NodeWarden 增加了许多新功能，包括离线使用、自动云备份、多用户管理、",
+          "link": "https://www.appinn.com/nodewarden-update-1/",
+          "publishedOn": "2026-11-27T09:13:00.000Z",
+          "wordCount": 2577,
+          "title": "NodeWarden – 不用服务器，在 Cloudflare 上免费自建密码管理器【续】",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/NodeWarden-Cloudflare-E5858DE8B4B9E5AF86E7A081E7AEA1E79086E599A8.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/snapfind/",
+          "author": "青小蛙",
+          "description": "SnapFind 是一款功能极简的开源 Windows 工具，只做一件事：从屏幕上提取文字。无需联网，无需部署大模型，按下快捷键、框选屏幕区域，即可完成 OCR 文字识别。@Appinn 来自发现频道，开发者自荐：https://meta.appinn.net/t/topic/89360 SnapF",
+          "link": "https://www.appinn.com/snapfind/",
+          "publishedOn": "2026-11-27T08:04:43.000Z",
+          "wordCount": 2469,
+          "title": "SnapFind – 只做截图文字识别的开源工具，本地离线 OCR",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/SnapFindE688AAE59BBEE69687E5AD97E8AF86E588ABE5AEA3E4BCA0E59BBE.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/linux-nfs2root/",
+          "author": "青小蛙",
+          "description": "Linux NFS 服务端曝出严重漏洞 NFS2ROOT（CVE-2026-99362）。开启 NFSv4.1 或 NFSv4.2 共享的 NAS 和自建服务器，应检查更新并限制访问。",
+          "link": "https://www.appinn.com/linux-nfs2root/",
+          "publishedOn": "2026-11-26T14:22:55.000Z",
+          "wordCount": 2567,
+          "title": "Linux NFS 曝出 9.8 分漏洞 NFS2ROOT，开了 NFS 共享的 NAS 用户注意",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/linux-nfs2root-cover.jpg"
+        },
+        {
           "id": "https://www.appinn.com/modern-web-guidance/",
           "author": "青小蛙",
           "description": "如何让 AI 写网页的时候，不使用过时的技术？ 不知道你有没有遇到过：AI 帮你写网页，用的却是几年前的技术。明明浏览器已经原生支持的功能，它还要引入一堆第三方依赖，不仅增加了代码量，还可能带来额外的内存占用、性能损耗，甚至安全隐患。 说实话，青小蛙表示不知道 AI 用了什么技术。 Google C",
@@ -355,26 +385,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/ItsycalE4B880E5B08FE697B6E8AEA1E697B6E599A8E69BB4E696B0.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/altrun-ahk/",
-          "author": "青小蛙",
-          "description": "套用 taoran 同学的评论： 这是一款来自发现频道，开发者 @zhugecaomao 同学的自荐，标题有点长： ALTRun – 不到 1 MB 的开源启动器，拼音首字母搜索、Everything 文件搜索、剪贴板历史和对话框快速跳转 大家好, 我是 ALTRun (ahk) 的作者",
-          "link": "https://www.appinn.com/altrun-ahk/",
-          "publishedOn": "2026-11-17T13:20:57.000Z",
-          "wordCount": 2518,
-          "title": "ALTRun – 不到 1 MB，接替老牌同名开源启动器，支持拼音首字母、Everything 搜索、Listary 模式、剪贴板历史等",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/Copy-of-appinn-homework-2026-11-17T211851.520.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/cutefish/",
-          "author": "青小蛙",
-          "description": "现在问题来了，在 Linux 上，能运行 Mac 应用吗？ Cutefish：让 Linux 直接运行 Mac 应用 Cutefish 展示了一项有趣的技术：在 Linux 中运行 Mac 应用，已成功启动了 Things 3、TextMate、CotEditor、Hex Fiend 等软件，甚至连",
-          "link": "https://www.appinn.com/cutefish/",
-          "publishedOn": "2026-11-17T08:55:29.000Z",
-          "wordCount": 2619,
-          "title": "Cutefish – 30万行代码，让 Linux 运行 Mac 应用",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/E4B889E58D81E4B887E8A18CE4BBA3E7A081E8AEA9-Linux-E8B791E8B5B7-Mac-E5BA94E794A8.jpg"
         }
       ]
     },
@@ -471,6 +481,16 @@
       "siteUrl": "http://www.ruanyifeng.com/blog/",
       "articles": [
         {
+          "id": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+          "author": null,
+          "description": "这里记录每周值得分享的科技内容，周五发布。...",
+          "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+          "publishedOn": "2026-11-27T00:10:30.000Z",
+          "wordCount": null,
+          "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+          "imageUrl": null
+        },
+        {
           "id": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
           "author": null,
           "description": "这里记录每周值得分享的科技内容，周五发布。...",
@@ -509,6 +529,116 @@
       "feedUrl": "https://www.solidot.org/index.rss",
       "siteUrl": "https://www.solidot.org",
       "articles": [
+        {
+          "id": "https://www.solidot.org/story?sid=86010",
+          "author": null,
+          "description": "蓝色巨人决定停止为其咨询部门员工提供美国工作签证及绿卡担保。该公司咨询部门有逾 15 万员工，受影响员工可选择到其他国家工作，或在 2026 年 12 月 31 日前离职。IBM 未披露具体有多少员工会受到影响，也未说明其中有多少人身处美国。员工有三周时间决定是否接受外派。对于不愿接受海外职位的员工，公司将提供相当于三个月的离职补偿金，将 2026 年 12 月 31 日定为他们的最后工作日。在匿名员工论坛 Blind 上，一位 IBM 员工说到印度工作可能意味着减薪 80%。 HireMe CEO George Carrillo 指出，调动工作岗位可能意味着举家搬迁。它会影响配偶的工作、子女的教育、医疗保健以及多年的规划。人力资源部门应提供明确的选择、截止日期和协调一致的支持。",
+          "link": "https://www.solidot.org/story?sid=86010",
+          "publishedOn": "2026-11-27T08:55:50.000Z",
+          "wordCount": 322,
+          "title": "IBM 停止签证担保，让 H-1B 持有者选择离职或离开美国",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86009",
+          "author": null,
+          "description": "北京时间 11 月 18 日 18 时 16 分 07 秒，旅行者 1 号与地球的距离达到约 259 亿公里，相当于光在真空中传播 24 小时的距离，也就是一光日。但与此同时旅行者 1 号出现了技术故障，给这一里程碑时刻蒙上了一层阴影。11 月 14 日旅行者 1 号发回的信号缺乏帧同步信息，意味着 NASA 无法解读接收到的科学数据或工程数据。遥测数据的缺乏让任务控制人员无法监测其运行状态，也无法获取其在星际空间收集到的测量结果。导致此次故障的确切原因尚不明确。",
+          "link": "https://www.solidot.org/story?sid=86009",
+          "publishedOn": "2026-11-27T08:34:43.000Z",
+          "wordCount": 317,
+          "title": "旅行者 1 号发回无法解读的信息",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86008",
+          "author": null,
+          "description": "昆士兰大学研究人员利用重力、电梯和一台高灵敏度重力仪成功穿墙传递信息。实验在大学的 Parnell 楼进行，研究人员让电梯在两个楼层之间往返移动，其中 1.8 公吨配重在 0 和 1 之间切换，相邻卫生间里的重力仪探测到了重力场的变化，将信号翻译为单词 Gravity（重力）。Charles Woffinden 博士表示，不同于电磁信号，重力信号无法通过在传播路径上放置普通物质屏蔽。虽然目前的系统还远未达到实用阶段，但它证明利用一种普通物理屏障无法阻挡的方式进行通信是可行的。研究人员利用的电梯来自 1950 年代，运行速度很慢，每分钟仅能传输 1 比特数据，发送一个单词需要整整一个小时。研究人员称，如果利用量子传感器，重力通信距离能提高到 500 米，数据传输速率能达到每分钟 15 比特。",
+          "link": "https://www.solidot.org/story?sid=86008",
+          "publishedOn": "2026-11-27T07:37:46.000Z",
+          "wordCount": 304,
+          "title": "物理学家使用重力发送无法屏蔽的信息",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86007",
+          "author": null,
+          "description": "根据发表在《科学》期刊上的一项研究，2023 年和 2024 年的全球极端高温导致地球地表淡水资源出现前所未有的下降，河流流量以及湖泊和水库蓄水量急剧减少，即使在湿润地区也是如此。中科院研究人员分析了 1991 年至 2025 年间全球河流流量以及湖泊和水库蓄水量的变化，发现了三个截然不同的阶段：1991 年至 2006 年间的显著波动、2007 年至 2022 年间的相对稳定期，以及 2023 年至 2024 年间的突发性中断——在此期间，河流流量和地表水蓄水量均急剧下降。与 1991 年至 2020 年的平均水平相比，全球河流流量下降了约 5.7%，湖泊和水库的有效蓄水量则下降了 9.5%。尽管河流流量自 2025 年起开始回升，但作者发现，在他们考察的历史记录中，2023–2024 年的下降幅度是前所未有的。南美洲受到的冲击尤为严重：河流流量下降了 17.8%，地表水蓄水量减少了 16.5%，而与此同时，部分地区却遭遇了极端降雨和洪涝灾害。研究人员将这些下降归因于太平洋厄尔尼诺现象与热带北大西洋同时变暖之间的一种不同寻常的相互作用。虽然厄尔尼诺现象通常会抑制亚马逊地区的降雨，但异常温暖的大西洋放大了其效应，导致大气中的水汽偏离南美洲北部，从而加速了河流流量和地表水蓄水量的下降。",
+          "link": "https://www.solidot.org/story?sid=86007",
+          "publishedOn": "2026-11-27T06:32:42.000Z",
+          "wordCount": 313,
+          "title": "极端高温引发地表淡水急剧下降",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86006",
+          "author": null,
+          "description": "今天的老年人相比上一代人认知衰退更慢记忆更好。一项针对 1910-1964 年间出生的 21.9 万人的研究发现，出生年份每向后推移十年，60 岁时的记忆力得分便会提高 10%。全世界很多国家的人口正在老龄化，患有痴呆症的人数也在上升。但过去四十年美国人任何年龄患痴呆症的个人风险下降了三分之二。研究人员推测，记忆力的提升可能得益于童年时期更好的教育、医疗保健和营养状况；而认知功能衰退速度的放缓，则可能受到人生后期多种因素的影响，例如心血管疾病和代谢性疾病治疗水平的改善。",
+          "link": "https://www.solidot.org/story?sid=86006",
+          "publishedOn": "2026-11-26T15:58:59.000Z",
+          "wordCount": 290,
+          "title": "今天的老年人相比上一代人记忆力衰退放缓",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86005",
+          "author": null,
+          "description": "根据发表在《柳叶刀》期刊上的一项研究，英国人性生活频率大幅下降，从 1990 年每月四次降至如今的每月两次；三分之一的 16–24 岁年轻人表示从未有过性行为，而 1990-2010 年间这一比例是五分之一；过去十年同性性行为的报告在增加；观看网络色情非常流行，一半年轻女性和近九成年轻男性表示过去一年曾看过色情；无子女女性明确表示不打算生育的比例过去十年间翻了一番；等等。",
+          "link": "https://www.solidot.org/story?sid=86005",
+          "publishedOn": "2026-11-26T15:41:40.000Z",
+          "wordCount": 295,
+          "title": "英国人性生活频率大幅下降",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86004",
+          "author": null,
+          "description": "2025 年 4 月 1 日去世的网络工程师 Dave Täht 获得了互联网协会颁发的 Jonathan B. Postel 服务奖。今年初路由器发行版 OpenWrt 曾为纪念他而以他的名字命名 v25.12.0。互联网协会称：在 Täht 看来，视频通话中断、网页加载缓慢、进度条冻结——这些现象统称为缓冲区膨胀（bufferbloat）——都是阻碍互联网连接的障碍。所谓缓冲区膨胀是指数据在负责转发流量的硬件设备中滞留的时间。Täht 致力于寻找并推广解决网络拥塞的方案，旨在让人们真正享受到互联网的全部潜能。",
+          "link": "https://www.solidot.org/story?sid=86004",
+          "publishedOn": "2026-11-26T15:24:13.000Z",
+          "wordCount": 331,
+          "title": "已故网络工程师 Dave Täht 获得 Jonathan B. Postel 服务奖",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86003",
+          "author": null,
+          "description": "基因编辑猪肾在人体内正常工作一年。58 岁的美国新罕布什尔州居民 Molly Falco 迎来了接受猪肾移植一周年的重要时刻。去年 11 月 22 日，她在麻省总医院接受了基因编辑猪肾移植手术。过去一年里，猪肾持续承担清除体内毒素、产生尿液及调节体液平衡等功能，让长期饱受肾病困扰的她逐渐恢复正常生活。如今她重新开起了汽车，能够为家人做饭，甚至计划恢复滑雪。美国约 9 万人正在等待肾脏移植，而 2025 年实际完成的肾移植手术不足 2.6 万例。由于猪器官在大小和部分生理功能上与人体器官相近，猪成为异种器官移植的重要供体来源。\n人体免疫系统会识别猪细胞表面的特定分子，并攻击移植器官。研究人员通过基因编辑，去除猪体内部分容易引起排斥的基因，同时引入有助于提高人体兼容性的人类基因，以减轻免疫系统对移植器官的攻击。Falco 接受的猪肾来自生物技术公司 eGenesis 培育的基因编辑猪，共经过 69 处基因编辑。其中 3 处用于去除容易引发免疫排斥的猪抗原，7 处用于引入提高人体兼容性的人类基因，另外 59 处用于使猪内源性逆转录病毒失活，降低潜在的跨物种感染风险。",
+          "link": "https://www.solidot.org/story?sid=86003",
+          "publishedOn": "2026-11-26T14:49:24.000Z",
+          "wordCount": 310,
+          "title": "基因编辑猪肾在人体内正常工作一年",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86002",
+          "author": null,
+          "description": "中科院研究人员针对在南宁隆安穿山洞和柳州鹿寨龙船洞两处地点获得的 4 颗人类牙齿化石（分别距今至少 10.1 万年和 10.5 万年—4.3 万年）开展了古蛋白质组学和形态学综合分析。研究人员将穿山洞和龙船洞发现的牙齿，与其他人属标本进行比较。结果显示，两个组合呈现出截然不同的表型特征。研究人员对龙船洞以及穿山洞样本进行了古蛋白质提取，发现龙船洞样本可能代表华南地区一支具有丹尼索瓦亲缘关系的谱系，而穿山洞牙齿可能属于华南地区一支不同于丹尼索瓦人的独立谱系。研究提示华南可能是古老型人类的地理避难所与演化熔炉，为理解东亚古人类种群结构、区域变异与可能的基因交流提供了重要基准，代表了重建亚洲古人类种群演化历史的重要一步。",
+          "link": "https://www.solidot.org/story?sid=86002",
+          "publishedOn": "2026-11-26T14:28:12.000Z",
+          "wordCount": 292,
+          "title": "中国发现新古人类支系",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86001",
+          "author": null,
+          "description": "根据欧盟哥白尼气候变化服务中心(C3S)的数据，全球气温已连续六天比工业化前水平高 2C。本周一全球日地表气温比工业化前水平高 2.24C 创历史新高，预计未来至少几天内气温仍将维持这一高位。此前只有两次日气温升幅超过 2C 的记录，分别出现在 2023 年 11 月和 2024 年 2 月，那两次持续时间较短，升温幅度都不及这次。科学界担心全球暖化可能在加速。目前地球正处以一次超强厄尔尼诺事件中。上一次如此强度的厄尔尼诺现象发生在 1870 年代，曾引发大规模饥荒，导致 5000 万人丧生。最新的厄尔尼诺现象将在未来几个月内达到峰值，其全面影响可能要到数月后才会显现。",
+          "link": "https://www.solidot.org/story?sid=86001",
+          "publishedOn": "2026-11-26T14:06:07.000Z",
+          "wordCount": 308,
+          "title": "地球连续六天气温比工业化前水平高 2C",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86000",
+          "author": null,
+          "description": "本世纪初，南非 KwaZulu-Natal 省的一名年轻女性感染了 HIV。她本可能成为统计数字的一部分，但通过参与 HIV 研究她却给数百万人带来了希望。她被发现能对 HIV 病毒产生极其强烈的免疫反应。她需要在药物的帮助下才能控制病毒，但她体内的抗体被认为至今发现的最强效 HIV 抗体之一。在科学文献里她被称为 CAP256。科学家现在认为，通过模拟她感染 HIV 过程中的部分关键元素，能训练其他人的免疫系统产生同样强效的抗体去阻断多种不同的 HIV 毒株，最终研发出一种能彻底阻断 HIV 感染疫苗。CAP256 体内广谱中和抗体的存在给科学家研发疫苗带来了希望。",
+          "link": "https://www.solidot.org/story?sid=86000",
+          "publishedOn": "2026-11-26T09:41:58.000Z",
+          "wordCount": 301,
+          "title": "艾滋病疫苗终于触手可及",
+          "imageUrl": null
+        },
         {
           "id": "https://www.solidot.org/story?sid=85999",
           "author": null,
@@ -1327,96 +1457,6 @@
           "publishedOn": "2026-11-18T06:36:06.000Z",
           "wordCount": 319,
           "title": "Google AI Overviews 导致搜索流量下降四成",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85915",
-          "author": null,
-          "description": "美国学生的成绩从十多年前开始下滑，这一时间趋势与智能手机的流行基本一致，引发了对智能手机在学生成绩下滑中所扮演角色的疑问。很多美国州和学校开始执行手机禁令。最新研究显示，手机禁令略微提升了学生成绩。研究调查了 2021-2026 年间就读于 4600 所学校的 330 万名三至十年级的美国学生，使用 MAP 测试成绩，比较了实施严格手机禁令的学校与未实施禁令学校的学生的学业表现。研究发现，手机禁令学校学生至少部分考试成绩略有提高——少许提升幅度更大——且有证据表明，这种提高会随着时间的推移而增加。研究人员解释说，正如成绩的下降会逐年累积一样，进步也可能是渐进的。美国已有 46 个州对学校使用手机实施禁令或限制。各州规定不尽相同，学校的执行力度也各有差异。",
-          "link": "https://www.solidot.org/story?sid=85915",
-          "publishedOn": "2026-11-17T16:24:55.000Z",
-          "wordCount": 295,
-          "title": "学校禁止手机有助于提高学生成绩",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85914",
-          "author": null,
-          "description": "加州理工教授 Yi Ni 教的是学校每一位学生都必须修的数学必修课，他仍然采用传统的授课方法，没有用笔记本电脑和投影仪，而是在黑板上写满粉笔字。在加州理工任教 17 年的 Ni 教授表示不再根据作业题目做的是否正确打分，因为学生可以使用 AI 完成作业。他现在只根据作业是否完成打分。他说，如今教育的一大问题是所有大学数学作业都可以用 AI 完成。一名数学专业学生表示自己不使用 AI，因为一旦参加线下考试就会暴露自己对 AI 的依赖。Ni 教授表示无法判断学生是否使用 AI 完成作业。因为不同于 AI 生成的有特征的文本，AI 程序非常擅长用数学语言解数学题目。",
-          "link": "https://www.solidot.org/story?sid=85914",
-          "publishedOn": "2026-11-17T10:22:40.000Z",
-          "wordCount": 312,
-          "title": "加州理工数学教授不再根据作业打分，因为作业很容易用 AI 完成",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85913",
-          "author": null,
-          "description": "Top500 公布了 2026 年 11 月的最新超算榜单，深圳国家超算中心的灵晟第二次登顶。Top10 榜单完全没变：灵晟以 2.198 Exaflop/s 的 HPL 测试性能稳居第一，它是 Top500 榜单中首个仅靠 CPU 实现持续双精度浮点性能逾 2 Exaflops 的超算系统，灵晟使用了有 304 个核心的 LX2 CPU，总共 1379 万个核心，运行频率 1.55 GHz，操作系统是麒麟，功耗为 42.2 兆瓦。排名前十的还有；美国劳伦斯利弗莫尔国家实验室的 El Capitan，使用 AMD 第四代 EPYC 处理器，性能 1.809 Exaflop/s；橡树岭国家实验室（ORNL）的 Frontier，使用 AMD 第三代 EPYC，性能 1.353 Exaflop/s；阿贡国家实验室 Aurora 使用英特尔 Xeon CPU，性能 1.012 Exaflop/s，德国 Jülich 超算中心的 JUPITER Booster，使用英伟达 GH Superchip 72C 3GHz，性能 1 Exaflop/s。之后还有意大利 HPC7，微软 Microsoft Azure 超算 Eagle，意大利 HPC6，日本超算富岳，瑞士 Alps。11 月榜单仅包含 27 套新超算系统，这是该榜单历史上更替率最低的一次，新上榜超算中韩国的汉江排名最前，排在第 12 位，它是 HPE Cray EX254n 系统，使用了英伟达的 Grace CPU 和 GH200，性能 342.6 Petaflop/s。全球的新计算机硬件都被投入到 AI 热潮中了，全球 AI 总算力超过了 1500 万块英伟达 H100 GPU，而美国五大云计算服务商掌握了全球约 71% 的 AI 算力。",
-          "link": "https://www.solidot.org/story?sid=85913",
-          "publishedOn": "2026-11-17T09:54:30.000Z",
-          "wordCount": 385,
-          "title": "灵晟继续登顶 Top500 榜单",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85912",
-          "author": null,
-          "description": "卡内基梅隆大学上线了 CS Learn 平台，类似 25 年前的 MIT 开放课程 OpenCourseWare，免费提供计算机科学(CS)相关课程，相关教学视频则托管在 YouTube 上。运营者表示会陆续上传大学计算机科学系课程的完整学期讲义，涵盖各种主题，本周每天一门课程。更多课程将于明年一月上线。",
-          "link": "https://www.solidot.org/story?sid=85912",
-          "publishedOn": "2026-11-17T09:25:29.000Z",
-          "wordCount": 294,
-          "title": "卡内基梅隆免费公开计算机科学课程",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85911",
-          "author": null,
-          "description": "日本理化学研究所超算富岳的运行系统遭到外部非法访问，用户信息可能已经外泄。除大学等研究机构外，产业界也可使用“富岳”。因遭到非法访问，理研已暂停富岳运行，据悉恢复时间未定。遭到非法访问的是用户申请使用“富岳”时需连接的系统。受害范围取决于用户登记了多少个人信息。目前正在调查非法访问发生的时间以及被发现的经过。",
-          "link": "https://www.solidot.org/story?sid=85911",
-          "publishedOn": "2026-11-17T08:35:50.000Z",
-          "wordCount": 286,
-          "title": "富岳运行系统遭非法访问",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85910",
-          "author": null,
-          "description": "FBI 发出警告，黑客正在利用名为 Artex 的 AI 驱动渗透测试工具，在部分情况下不到三个小时即可成功入侵网络。该工具已被发现与针对韩国金融机构、至少 2250 家 ConnectWise 客户以及 Barracuda 公司的攻击事件有关。Artex 最初是一个开源工具，开发者已将其转为闭源，但其开源版本在互联网上仍然很容易找到。Artex 会通过快速扫描受害者的网络寻找弱点，随后利用简单的安全漏洞如防护薄弱、密码泄露或被盗等建立立足点，之后借助 Artex 在网络内搜寻数据库、邮箱及其它敏感信息。",
-          "link": "https://www.solidot.org/story?sid=85910",
-          "publishedOn": "2026-11-17T08:07:03.000Z",
-          "wordCount": 311,
-          "title": "FBI 警告黑客利用 Artex 能在三小时内入侵网络",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85909",
-          "author": null,
-          "description": "在 AI 辅助漏洞发现时代，漏洞发现的数量越来越多，补丁开发的速度都跟不上了。Linux 发行版 Ubuntu 开发商 Canonical 向其付费订阅用户提供了一个选项：用 AI 生成的安全补丁修复 AI 发现的漏洞。Canonical 为   Ubuntu Pro 用户提供了 AI 安全补丁库 Edge archive。Canonical 表示，它不会在稳定版本中自动合并 AI 生成的补丁，但 Ubuntu Pro 用户可以选择使用。Edge archive 中的补丁未经过全面的扩展测试与验证合格，用户可自行评估。通过常规安全渠道发布的安全更新，仍将由人工进行验证。",
-          "link": "https://www.solidot.org/story?sid=85909",
-          "publishedOn": "2026-11-17T07:56:48.000Z",
-          "wordCount": 323,
-          "title": "Canonical 向订阅用户提供可选的 AI 生成安全补丁",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85908",
-          "author": null,
-          "description": "一位开发者利用 AI 工具寻找 Windows 未记录的功能，结果发现了一个 DLL 文件记录了用户使用的编程智能体如 codex.exe、claude.exe、copilot.exe 和 cursor.exe 等，以及开发者工具如 python.exe、dotnet.exe、 gcc.exe 和 code.exe 等。该 DLL 文件是 MissionControlAggregator.dll，是一个运行中的 Windows 组件，它会将记录的信息保存在本地，报告给 Windows 诊断系统。除非用户选择退出诊断数据收集（默认启用），那么这些数据最终会发送给微软。MissionControlAggregator.dll 通过字符串比较操作检查一系列 AI 智能体和开发者工具。",
-          "link": "https://www.solidot.org/story?sid=85908",
-          "publishedOn": "2026-11-17T06:50:24.000Z",
-          "wordCount": 313,
-          "title": "Windows 收集用户计算机安装的编程智能体和开发工具",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85907",
-          "author": null,
-          "description": "根据发表在《Nature Sustainability》期刊上的一项研究，美国超大规模数据中心的用电量与部分州的总用电量相当。超大规模数据中心为云计算、大模型训练以及 AI 工具的全球部署等服务提供支撑，它们主要依赖化石燃料提供电力。研究人员利用卫星图像分析了美国 403 座超大规模数据中心，估算了它们在 2024 年 5 月至 2025 年 4 月期间不同运行负荷下的年度耗电量，根据数据中心所在地区电网的能源构成估算出其碳排放量。结果显示超大规模数据中心总用电量根据不同运行负荷在 68-99 TWh 之间，用电量上限已接近印第安纳州、密歇根州和田纳西州等州全年的总用电量。研究期间这些数据中心的用电量占美国总用电量的 1.8%，产生了约 2570 万公吨的二氧化碳排放。研究人员认为，数据中心今天的电力需求和碳排放量可能远高于研究期间的水平。研究还发现，超大规模数据中心所需的电力约 54% 来自化石燃料——主要是天然气（38%）和煤炭（15%），四分之一的电力来自电网碳排放强度高于平均水平的地区。",
-          "link": "https://www.solidot.org/story?sid=85907",
-          "publishedOn": "2026-11-17T06:11:57.000Z",
-          "wordCount": 306,
-          "title": "美国超大规模数据中心的用电量与部分州的总用电量相当",
           "imageUrl": null
         }
       ]
