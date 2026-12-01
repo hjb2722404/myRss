@@ -12,6 +12,61 @@
       "siteUrl": "https://www.appinn.com",
       "articles": [
         {
+          "id": "https://www.appinn.com/linux-usb2shell/",
+          "author": "青小蛙",
+          "description": "电影里经常有这样的情节：黑客来到一台电脑前，插入一个神秘的 USB 设备，屏幕开始滚动代码，几秒钟之后，就获得了整台电脑的控制权。 现在，这个场景真的在 Linux 上实现了。 安全研究人员近日公开了一个名为 usb2shell（CVE-2026-98232） 的 Linux 内核安全漏洞，只需要将",
+          "link": "https://www.appinn.com/linux-usb2shell/",
+          "publishedOn": "2026-12-01T09:21:26.000Z",
+          "wordCount": 2567,
+          "title": "插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232）",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/UE79B98E68F92E585A5E58DB3E88EB7RootE69D83E99990.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/file-browser-quantum/",
+          "author": "青小蛙",
+          "description": "拥有 3.58 万 GitHub Star 的经典开源文件管理器 File Browser，已于 2026 年 9 月 1 日正式归档，停止了所有功能更新、Bug 修复和安全更新。 有意思的是，这是原作者 15 岁时开发的一个个人项目。十多年后，他决定彻底放手。 不过，它的一个增强版分支 File",
+          "link": "https://www.appinn.com/file-browser-quantum/",
+          "publishedOn": "2026-12-01T08:58:47.000Z",
+          "wordCount": 2721,
+          "title": "15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/E697A5E890BDE5B1B1E699AFE4B8ADE79A84-File-Browser-E5918AE588ABE4B88EE696B0E7949F.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/fluxdown/",
+          "author": "青小蛙",
+          "description": "今天介绍的，是一款让我惊叹了好几天的下载工具：FluxDown。 动笔之前，我想过好几个宣传噱头：加强版 IDM、全协议下载神器、下载工具的究极进化…… 但想来想去，还是觉得有一句话最能表达我的真实感受： 让你我再次爱上下载！ Rust 引擎，轻快又高效 FluxDown 使用 Rust 开发，在保",
+          "link": "https://www.appinn.com/fluxdown/",
+          "publishedOn": "2026-12-01T07:59:31.000Z",
+          "wordCount": 2527,
+          "title": "下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元",
+          "enclosure": {
+            "url": "https://static3cdn.appinn.com/images/2026/12/9-ezgif.com-resize-video-1.mp4",
+            "length": "237468",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/FluxDownE585A8E5B9B3E58FB0E4B88BE8BDBDE5B7A5E585B7.banner.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/123pan-free-upload-download-restrictions/",
+          "author": "青小蛙",
+          "description": "截止2026年12月1日，123云盘已经彻底取消免费服务：免费用户无法上传文件、无法下载文件，也无法下载自己的文件。@Appinn 来自青小蛙的123云盘免费账号显示：您的账号当前无可用上传流量额度，请开通相关会员套䬸后重试。 而在下载自己的文件时，也提示需要付费才能下载： 停售公告 在登录后的公告",
+          "link": "https://www.appinn.com/123pan-free-upload-download-restrictions/",
+          "publishedOn": "2026-12-01T03:11:39.000Z",
+          "wordCount": 2368,
+          "title": "123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/123E4BA91E79B98E58A9FE883BDE58F97E99990E8ADA6E7A4BA.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/cloudcone-cyber-monday-2026/",
+          "author": "青小蛙",
+          "description": "CloudCone 又发来邮件，黑五之后的网络星期一（Cyber Monday）优惠上线了。这次有三款洛杉矶 VPS，最低 11.99 美元/年。邮件发出时，最低档只剩 204 台，先到先得。 三款 VPS 套餐 三款都在美国洛杉矶机房，采用 RAID-10 存储，提供 1 Gbps 端口、1 个",
+          "link": "https://www.appinn.com/cloudcone-cyber-monday-2026/",
+          "publishedOn": "2026-11-30T11:44:50.000Z",
+          "wordCount": 2531,
+          "title": "CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/cover-1796039011555-1.jpg"
+        },
+        {
           "id": "https://www.appinn.com/archive95/",
           "author": "青小蛙",
           "description": "在大模型时代之前，想要了解古代互联网是什么样子的，只有互联网档案馆的互联网时光机（Wayback Machine）可以实现。它目前保存了超过1万亿个网页的历史快照。 小众软件也有14000多个快照被保存进去了： Archive95 – 保存互联网档案馆没保存的网页 有位开发者干起了互联网",
@@ -330,26 +385,6 @@
           "wordCount": 3090,
           "title": "Strata 0.2.18 新增 220B 开源大模型 Hy4-Flash，门槛上涨至 64GB 内存",
           "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/ChatGPT-E59BBEE5838F-2026E5B9B411E69C8822E697A5-13_35_55.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/google-ai-pro-black-friday-2026/",
-          "author": "青小蛙",
-          "description": "Google Gemini 黑五促销开启，美区 Google AI Pro 年费最高五折，折后约 99.99 美元。符合条件的 Google One 老用户可提前参加，具体优惠以结算页面为准。",
-          "link": "https://www.appinn.com/google-ai-pro-black-friday-2026/",
-          "publishedOn": "2026-11-21T11:14:51.000Z",
-          "wordCount": 2531,
-          "title": "Google Gemini 黑五五折！AI Pro 年费约 100 美元，Google One 老用户也能参加",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/google-ai-pro-black-friday-2026-cover-eu.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/dettato/",
-          "author": "青小蛙",
-          "description": "Dettato 能把 MP3、WAV 转成可编辑的多轨 MIDI。可以看音符、换乐器、改旋律，也可以把它当作扒谱和编曲的起点。",
-          "link": "https://www.appinn.com/dettato/",
-          "publishedOn": "2026-11-21T06:25:34.000Z",
-          "wordCount": 2778,
-          "title": "Dettato：多乐器音频转 MIDI，每个乐器一个音轨，再加一个鼓组音轨",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/MP3转MIDI多轨工作流.jpg"
         }
       ]
     },
@@ -358,6 +393,26 @@
       "feedUrl": "https://css-tricks.com/feed/",
       "siteUrl": "https://css-tricks.com",
       "articles": [
+        {
+          "id": "https://css-tricks.com/?page_id=398844",
+          "author": "Geoff Graham",
+          "description": "The CSS alpha() function takes a relative color and adds transparency to it.\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/functions/a/alpha/",
+          "publishedOn": "2026-12-01T17:39:54.000Z",
+          "wordCount": 2948,
+          "title": "alpha()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=395601",
+          "author": "Preethi",
+          "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+          "publishedOn": "2026-11-30T14:51:09.000Z",
+          "wordCount": 3133,
+          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
+        },
         {
           "id": "https://css-tricks.com/?p=398761",
           "author": "Geoff Graham",
@@ -459,6 +514,166 @@
       "feedUrl": "https://www.solidot.org/index.rss",
       "siteUrl": "https://www.solidot.org",
       "articles": [
+        {
+          "id": "https://www.solidot.org/story?sid=86045",
+          "author": null,
+          "description": "一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttcher 博士表示，每个人都不可避免会接触室内灰尘中的微塑料颗粒。我们每天有 90% 的时间是在室内度过，许多人完全没有意识到，他们在自家中所接触到的塑料颗粒含量如此之高。既是塑料瓶常见成分，也广泛应用于纺织纤维的 PET（聚对苯二甲酸乙二醇酯）存在于 99.5% 的灰尘样本中，占所检测到的塑料总质量的 80%。分析显示，平均每天每平方米灰尘中会沉降 35 微克的微塑料颗粒，部分情况下会超过 500 微克。这意味着家庭生活空间中每平方米每年因室内灰尘而产生的微塑料和纳米塑料总量可达近 13 克，极端情况下甚至高达 200 克。",
+          "link": "https://www.solidot.org/story?sid=86045",
+          "publishedOn": "2026-12-01T14:45:44.000Z",
+          "wordCount": 307,
+          "title": "室内环境富含微塑料和纳米塑料",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86044",
+          "author": null,
+          "description": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨骼遗骸，其个体平均体重约为 22 公斤。2026 年 6 月研究团队发现了一只更大的有猛禽抓取痕迹的狒狒遗骸，其体重估计有 26.2 公斤。",
+          "link": "https://www.solidot.org/story?sid=86044",
+          "publishedOn": "2026-12-01T14:17:12.000Z",
+          "wordCount": 311,
+          "title": "猛禽能猎杀重达 20 公斤的成年狒狒",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86043",
+          "author": null,
+          "description": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。",
+          "link": "https://www.solidot.org/story?sid=86043",
+          "publishedOn": "2026-12-01T13:10:07.000Z",
+          "wordCount": 315,
+          "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86042",
+          "author": null,
+          "description": "中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选择应时应季，烹饪技法丰富，荤素、主副食搭配合理，追求色、香、味、形、器、意、养的协调统一，体现着中国人天人相应的生态观、食治养生的营养观和五味调和的美食观。",
+          "link": "https://www.solidot.org/story?sid=86042",
+          "publishedOn": "2026-12-01T12:51:43.000Z",
+          "wordCount": 287,
+          "title": "中餐进入非遗名单",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86041",
+          "author": null,
+          "description": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含义。2025 年底，三名研究人员重新引入 slopaganda 用于表示 AI 制作的低质量宣传内容。选择这一单词反映了对 AI 在塑造影响力上日益增加的担忧。该单词的使用频率过去一年增长了 1300%。",
+          "link": "https://www.solidot.org/story?sid=86041",
+          "publishedOn": "2026-12-01T12:49:07.000Z",
+          "wordCount": 317,
+          "title": "牛津的 2026 年年度单词是 slopaganda",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86040",
+          "author": null,
+          "description": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。",
+          "link": "https://www.solidot.org/story?sid=86040",
+          "publishedOn": "2026-12-01T09:58:26.000Z",
+          "wordCount": 300,
+          "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86038",
+          "author": null,
+          "description": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS Quick 才能使用它们。用户还可以将微软 Word、Excel 和 PowerPoint 文件导入到亚马逊的对应应用中，也能导出为微软的文件格式。Quick Docs 将于 12 月开启预览，之后开放给更多用户；Quick Sheets 和 Quick Slides 则计划于 2027 年 1 月开启预览。",
+          "link": "https://www.solidot.org/story?sid=86038",
+          "publishedOn": "2026-12-01T08:58:26.000Z",
+          "wordCount": 336,
+          "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86037",
+          "author": null,
+          "description": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为为赶上新品节游戏开发者会递交大量 Demo。Valve 表示正投入更多时间进行改进，但这些措施无法在 2 月前准备就绪。Valve 还将增聘人员应对激增的审核。Valve 没有在公告里提及生成式 AI，但生成式 AI 显然是其新游戏激增的主要原因。2026 年 10 月的新品节包含了 7240 款游戏，其中很多都使用了 AI。",
+          "link": "https://www.solidot.org/story?sid=86037",
+          "publishedOn": "2026-12-01T07:43:23.000Z",
+          "wordCount": 351,
+          "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86036",
+          "author": null,
+          "description": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美国学区正在考虑完全抛弃 Google 产品。Google 迫使美国学区在限制学生使用 AI 和访问其搜索引擎之间做选择。洛杉矶联合学区首席信息官 Jack Kelanic 在 AI 专题会议上透露，学区在学年初已在配发给学生设备上禁用了 Google AI 模式，教育工作者和教职工仍可使用该功能。他表示：我们将此视为 AI 在教育套件中的深度嵌入。如果官员裁定这一变化不符合学区的优先事项，学区也并非必须用 Google 产品不可。我们有其它选择，我们可以在一夜之间更改默认搜索引擎。",
+          "link": "https://www.solidot.org/story?sid=86036",
+          "publishedOn": "2026-12-01T06:51:31.000Z",
+          "wordCount": 337,
+          "title": "洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86035",
+          "author": null,
+          "description": "在藏于加拿大皇家安大略博物馆的一颗火星陨石内部，科学家意外挖出了一座微观尺度的地质宝库。研究团队在分析编号为 NWA 8171 的火星陨石时，于一块比罂粟籽还要微小的岩石碎片中，首度发现了几颗极为罕见的石榴石晶粒。这不仅是人类历史上第一次在火星样本中确认石榴石的存在，更为这颗红色行星的古老地质史抛出了一连串耐人寻味的谜团。这项发现之所以让行星科学界振奋不已，是因为在地球上，石榴石是极为经典的变质岩矿物，通常需要经历剧烈的高温、高压或热流体作用才能孕育而生，而科学家过去从未在火星上确认过具备这种严苛条件的地质环境。更关键的是，石榴石在结晶过程中就像一台精密的地质纪录器，能将当时环境的温度、压力与化学成分完整封存下来。这颗发现石榴石的 NWA 8171 陨石记录着火星早期的地质活动。这意味着火星远古时期可能曾发生过比我们想像中更剧烈的地质剧变，例如大规模的陨石撞击或深层岩浆侵入地壳所引发的局部高温高压变质作用。不过，科学家也谨慎地保留了另一种可能性：由于角砾岩本身就是大杂烩，这块含石榴石的碎片也有可能源自太阳系的其他天体，在撞上火星表面后才被混入岩浆之中。",
+          "link": "https://www.solidot.org/story?sid=86035",
+          "publishedOn": "2026-12-01T06:05:19.000Z",
+          "wordCount": 291,
+          "title": "火星陨石中发现石榴石",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86034",
+          "author": null,
+          "description": "西班牙研究人员分析了 TikTok 上的西班牙语反疫苗阴谋论。将疫苗视为生物武器、声称精英阶层企图借此控制人口，或是宣扬制药行业为牟取暴利而隐瞒真相——这些都是研究团队在分析 TikTok 反疫苗视频时发现的典型阴谋论。研究人员指出，分析西方富裕社会中的反疫苗现象，不仅有助于剖析社会极化与反科学话语，还能帮助理解诸如“地平说”等奇特的社会思潮。与政治或经济等允许存在多元观点的议题不同，科学以实证为依据；WHO 的数据表明，过去 50 年间疫苗已挽救了超过 1.46 亿名儿童的生命。“质疑疫苗并非简单的个人观点问题，而是表明社会在意识形态上出现了结构性失序，人们甚至愿意为了轻信荒诞不经的理论而拿自己和孩子的健康冒险，”论文作者之一的 Daniel Catalán 指出。研究的核心结论在于，TikTok 上的反疫苗虚假信息不仅通过散布错误的健康声明来传播，还依托于更宏大的阴谋论叙事、伪装的科学权威性，以及对平台技术特性的巧妙利用。研究中最具代表性的发现之一，是创作者通过刻意篡改语言（语言规避）来增加系统自动识别反疫苗内容的难度。具体而言，超过 20% 的受分析视频中出现了此类词汇变形。",
+          "link": "https://www.solidot.org/story?sid=86034",
+          "publishedOn": "2026-12-01T05:45:59.000Z",
+          "wordCount": 303,
+          "title": "TikTok 上的反疫苗阴谋论",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86033",
+          "author": null,
+          "description": "越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。对于注重隐私的即时通讯应用 Signal 而言，它只能利用有限的手段、竭尽所能限制 AI 助手读取屏幕内容。在 Android 上，Signal 采取的应对措施是当 AI 助手首次尝试读取 Signal 屏幕内容时，自动开启屏幕安全（Screen security）功能。由于 Android 生态差异，不是所有 Android 手机能获得防屏幕读取保护。此外用户需要将 Signal 更新至 v8.35.1 或更高版本。在 iPhone 上，如果运行 iOS 27 和 Signal 8.37 或更高版本，那么 Block Siri AI 功能默认启用了。该功能会阻止在应用内进行截屏或录屏，在 App Switcher 中隐藏该应用。",
+          "link": "https://www.solidot.org/story?sid=86033",
+          "publishedOn": "2026-11-30T15:25:13.000Z",
+          "wordCount": 339,
+          "title": "Signal 将阻止 AI 助手通过屏幕读取消息",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86032",
+          "author": null,
+          "description": "美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。为系统探究罕见突变对身高的作用，研究团队收集了 140 万成年人的测序数据与身高信息，重点分析了 DNA 的蛋白质编码区，并通过一系列测试，找出身高与常见及罕见基因突变之间的非随机关联。通过分析，团队在 207 个基因中发现了罕见突变，平均而言，这些突变与约 2 厘米的身高变化相关。他们还识别出 17 个对身高有极其显著影响的基因，这些基因的变异均会导致蛋白质丧失功能。在这项研究中，有 700 多人至少携带一种此类“功能丧失型”变异。携带这类变异的人，平均比不携带者高或矮约 9 厘米。其中影响最强烈的包括：ACAN 基因变异使身高降低 17 厘米，FBN1 基因变异使身高增加 11 。这些效应的量级，是大多数已知身高相关基因的 50 倍以上。",
+          "link": "https://www.solidot.org/story?sid=86032",
+          "publishedOn": "2026-11-30T14:40:02.000Z",
+          "wordCount": 321,
+          "title": "罕见基因突变对身高影响最多高达 17 厘米",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86031",
+          "author": null,
+          "description": "在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。央行以及网络安全部门表示正在评估局势，致力于恢复各项服务。银行已被要求延长营业时间，以缓解金融机构所面临的压力。受网络攻击影响，数字支付服务中断数日，很多客户无法访问其账户。央行表示，客户资金未遭到篡改，各银行正在密切监控所有交易。",
+          "link": "https://www.solidot.org/story?sid=86031",
+          "publishedOn": "2026-11-30T14:33:21.000Z",
+          "wordCount": 287,
+          "title": "加纳金融系统在遭网络攻击后限制取款",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86030",
+          "author": null,
+          "description": "新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。泄露的数据包括客户号码、性别、出生日期、所购商品名称以及哈希处理过的电邮地址。新百伦称哈希数据无法解密，但未披露使用的哈希算法。它将直接通过电子邮件联系受影响的客户，并提醒客户：公司绝不会通过电话、电子邮件、短信等通讯方式索要银行账户信息、信用卡信息、PIN 码、验证码、密码或此类敏感信息。它建议客户警惕冒充新百伦的钓鱼邮件。KARTE 的安全事故影响了日本的 570 家企业。",
+          "link": "https://www.solidot.org/story?sid=86030",
+          "publishedOn": "2026-11-30T11:14:09.000Z",
+          "wordCount": 303,
+          "title": "新百伦日本逾 370 万客户信息泄露",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86029",
+          "author": null,
+          "description": "韩国交易所发布公告称，交易所上市信息公示系统本月 27 日前后被植入恶意代码，导致该所登记保存的部分个人信息泄露。此次泄露的信息包括姓名、公司电话号码，共涉及 138 人。韩国交易所得知情况后，立即切断相关访问途径，并对系统漏洞进行检查，同时通过电子邮件等方式逐一通知受害人员。上市信息公示系统是上市公司录入并提交重大经营事项（如财报、增资、并购等）的专用渠道，这些信息在正式向市场公开前会先经由此系统处理。该系统存储着上市公司信息披露负责人的账户信息。此次被植入恶意代码被视为交易所安全管理存在漏洞的证据。韩国交易所称已从源头上排除了损害波及交易及结算系统的可能性，理由是这些系统之间有严格的物理隔离。",
+          "link": "https://www.solidot.org/story?sid=86029",
+          "publishedOn": "2026-11-30T10:58:24.000Z",
+          "wordCount": 289,
+          "title": "韩国交易所上市信息公示系统被入侵",
+          "imageUrl": null
+        },
         {
           "id": "https://www.solidot.org/story?sid=86028",
           "author": null,
@@ -1147,66 +1362,6 @@
           "publishedOn": "2026-11-22T10:05:07.000Z",
           "wordCount": 284,
           "title": "丰田尼桑本田同意标准化零部件以降低成本",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85955",
-          "author": null,
-          "description": "天文学家在距离地球 28 光年处发现了一个三星系统，挑战了对恒星演化的现有观念。该系统被命名为 Welopōʻa，包括两颗白矮星和一颗红矮星。白矮星是类太阳恒星耗尽燃料后的高致密残骸，而红矮星则比太阳暗淡得多。天文学家是在红矮星周围寻找行星时意外发现这一三星结构的：这颗红矮星与另一颗白矮星近距离相互旋转，而另一颗更遥远的白矮星围着这两个天体旋转。地球 100 光年内从未发现了类似天体结构。红矮星与其中一个白矮星距离非常近，意味着白矮星之前的类太阳恒星在红巨星阶段必定会与红矮星发生相互作用。在类似的天体系统中，膨胀的恒星可能会吞噬伴星，甚至导致两颗恒星合并。然而出乎意料的是，红矮星不仅幸存，其轨道还非常稳定。天文学家表示此类系统本不应该存在，他们无法给出明确的演化解释。",
-          "link": "https://www.solidot.org/story?sid=85955",
-          "publishedOn": "2026-11-21T14:40:48.000Z",
-          "wordCount": 297,
-          "title": "地球 28 光年外发现一个三星系统",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85954",
-          "author": null,
-          "description": "生死之旅从来不是平坦的。人体的衰老会呈现突然的跳跃加速，科学家正试图弄清楚衰老加速在细胞层面是何时发生的。发表在《Nature Communications》期刊上的一项研究调查了人类免疫系统，发现免疫系统衰老有两次突然加速。新加坡研究人员分析了 1828 名不同族裔、年龄在 19-97 岁之间健康个体的单细胞转录组。研究人员共对比了 380 万个免疫细胞，发现了基因活性发生显著变化的两次尖峰。两次尖峰分别出现在 40 岁左右和 60 岁后。每次尖峰人体内都出现炎症加剧，免疫细胞在维护和管理 RNA 及蛋白质方面的能力会有所下降。两个免疫衰老尖峰出现的时间在男女之间存在细微差异。女性部分抗癌 T 细胞表现出持续的激活状态；在生命后期，B 细胞、自然杀伤细胞和辅助性T细胞呈现衰老特征。男性在生命早期其辅助性 T 细胞的衰老特征则表现出波动。",
-          "link": "https://www.solidot.org/story?sid=85954",
-          "publishedOn": "2026-11-21T14:25:45.000Z",
-          "wordCount": 318,
-          "title": "人类免疫系统衰老在 40 岁和 60 岁后会加速",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85953",
-          "author": null,
-          "description": "新西兰天文摄影师 Brendan Larsen 在今年 9 月的一个晚上，历时逾两个小时拍摄了 578 张夜空照片。随后通过后期拼接呈现出如今地球轨道上卫星的密集程度。他在 Photoshop 中叠加了这些照片，剔除了恒星，只保留卫星运行轨迹所产生的光迹。整个过程耗时约 45 小时，每张照片中大约包含 25 颗左右的卫星。最终呈现的照片包含了约 1400 颗不同卫星留下的 14000 条运行轨迹——这些卫星用途包括了气象监测、互联网通信和导航系统等，它们都拥挤着争夺着有限的空间。",
-          "link": "https://www.solidot.org/story?sid=85953",
-          "publishedOn": "2026-11-21T14:05:43.000Z",
-          "wordCount": 302,
-          "title": "夜空中的人造卫星轨迹",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85952",
-          "author": null,
-          "description": "今年 9 月 OpenAI 宣布解决 Navier-Stokes 问题时引发了广泛争议，原因是当时有数学家正致力于解决该问题，而且已经取得了突破。现在 Anthropic 数学家发表几十万页的文档声称证明了黎曼猜想。数学家 Alessandro Maria Masullo 在广义黎曼猜想问题上投入了 12 年时间，他也取得了进展，其证明手稿正由另一名数学家 Brian Conrad 审阅，两人计划花一年时间完善手稿然后征求更多人意见后发表。但 Anthropic 的声明促使人类数学家不得不匆忙提前发布证明手稿。该证明手稿没有使用任何 AI 工具，完全由人类自己完成。",
-          "link": "https://www.solidot.org/story?sid=85952",
-          "publishedOn": "2026-11-21T11:09:59.000Z",
-          "wordCount": 307,
-          "title": "人类数学家匆忙发布广义黎曼猜想的证明手稿",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85951",
-          "author": null,
-          "description": "GTA 6 开发商 Rockstar Games 母公司 Take-Two Interactive 披露，游戏的预购加上首日销售额达到创纪录的了 37.9 亿美元。这是娱乐产品历史上金额最高的首日收入，超过了《复仇者联盟 4：终局之战》的全球总票房 29 亿美元。Take-Two 未公布游戏具体的销售数量。GTA 6 的开发成本据估计可能超过 15 亿美元，为史上最昂贵的游戏。开发游戏的员工有 21% 约 1000 人在公司工作了超过 10 年时间，这在游戏公司中间是非常罕见的。",
-          "link": "https://www.solidot.org/story?sid=85951",
-          "publishedOn": "2026-11-21T10:48:33.000Z",
-          "wordCount": 325,
-          "title": "GTA 6 首日销售额达到创纪录的 37.9 亿美元",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85950",
-          "author": null,
-          "description": "位于美国佛罗里达州的 RansomwareHelp.com 向勒索软件受害者提供解密服务，它通过其官网督促受害者不要支付赎金，声称它的先进解密工具能将数据、服务器和系统 100% 恢复到原始状态，受害者不需要向勒索软件组织屈服。RansomwareHelp.com 称其密码学专家利用独有工具和算法，能实现 100% 的数据恢复，成功率超过 99%。这家成立六年的公司声称有逾 28 年的行业经验，拥有一支由 80 名密码学、网络安全、取证分析和逆向工程专家组成的团队。它表示不会代表客户去促成、充当中间人，或向勒索者支付赎金。然而根据本周递交到罗德岛州\n的诉讼，该公司联合创始人兼 CTO Juan Ricardo Palacio Escobar 在 FBI 的一起钓鱼行动中——即 FBI 特工同时冒充勒索软件的受害者和攻击者两个角色，然后联系这家公司——被发现只是付费给勒索组织获取解密密钥，同时向受害者收取高额费用，根本不存在所谓的利用技术手段解密。该公司向受害者收取的费用远高于私下支付给勒索者的金额。",
-          "link": "https://www.solidot.org/story?sid=85950",
-          "publishedOn": "2026-11-21T10:11:05.000Z",
-          "wordCount": 307,
-          "title": "为勒索软件受害者提供解密服务的公司只是付钱给勒索软件组织",
           "imageUrl": null
         }
       ]
