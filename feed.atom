@@ -2,10 +2,189 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hjb2722404.github.io/myRss/index.html</id>
     <title>my rss</title>
-    <updated>2026-12-01T18:35:31.264Z</updated>
+    <updated>2026-12-02T23:50:46.847Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hjb2722404.github.io/myRss/index.html"/>
     <link rel="self" href="https://hjb2722404.github.io/myRss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[玩家在 Steam 上减少原价购买游戏]]></title>
+        <id>https://www.solidot.org/story?sid=86058</id>
+        <link href="https://www.solidot.org/story?sid=86058"/>
+        <updated>2026-12-02T16:49:38.000Z</updated>
+        <summary type="html"><![CDATA[对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活码的灵活性。在仍选择通过 Steam 购买游戏的 31% 用户中，其中 57% 是出于便利性，45% 是为了避免遭遇诈骗或购买到假激活码。近半数用户表示，如果其它平台能提供更低的价格，他们愿意考虑转向这些平台。调查还显示，94% 的用户在购买游戏前都会先到 Steam 查询价格。当游戏没有促销时，仅有 16% 的用户会选择原价购买；29% 会等打折，18% 则会转向第三方商店寻找价格更低的激活码。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前]]></title>
+        <id>https://www.solidot.org/story?sid=86057</id>
+        <link href="https://www.solidot.org/story?sid=86057"/>
+        <updated>2026-12-02T15:21:00.000Z</updated>
+        <summary type="html"><![CDATA[根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存数百万年，但由于人类的活动它们正在加剧。正在发生的厄尔尼诺事件被认为是有记录以来最强的一次，目前还未达到峰值。工业化前的气候下，如此强度的厄尔尼诺事件被认为是两千年一遇。但目前的气候下它正变成约 300 年一遇的事件，且随着地球持续暖化，其发生的可能性也在持续增加。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Expanded Font Fallbacks]]></title>
+        <id>https://css-tricks.com/?p=396152</id>
+        <link href="https://css-tricks.com/expanded-font-fallbacks/"/>
+        <updated>2026-12-02T15:03:43.000Z</updated>
+        <summary type="html"><![CDATA[I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?
+@font-face {
+  font-family: "NewFont";
+  src: url("./fonts/NewFont-Variable.woff2") format("woff2") tech(variations);
+  font-display: swap;
+  font-weight: 200 700;
+}
+It’s declared on …
+Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[教师在帮助学生解难题上优于 AI]]></title>
+        <id>https://www.solidot.org/story?sid=86056</id>
+        <link href="https://www.solidot.org/story?sid=86056"/>
+        <updated>2026-12-02T14:58:23.000Z</updated>
+        <summary type="html"><![CDATA[一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教师和 AI 辅导工具均被要求不得直接给出答案，而是引导学生自行思考解决问题。结果显示，使用 AI 的学生投入的精力明显多于在人类教师指导下的学生；依赖网络搜索的学生则感到压力更大，尝试解答的题目数量也较少。实验结束时，人类教师辅导组仅有 5.8% 的学生表示感到有压力；AI 组学生有 19.2% 感到有压力，网络搜索组学生则高达 32%。研究显示，AI 聊天机器人像一位不知疲倦的数字教练，不断督促学生继续钻研，但未能显著减轻解题过程中的挣扎感。相比之下人类教师擅长提供“支架式（scaffolding）”教学：在学生遇到困难时给予针对性指导，随着学生自信心的增强而逐渐减少干预。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节]]></title>
+        <id>https://www.solidot.org/story?sid=86055</id>
+        <link href="https://www.solidot.org/story?sid=86055"/>
+        <updated>2026-12-02T13:08:29.000Z</updated>
+        <summary type="html"><![CDATA[在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[13% 的肺癌患者从未吸过烟]]></title>
+        <id>https://www.solidot.org/story?sid=86054</id>
+        <link href="https://www.solidot.org/story?sid=86054"/>
+        <updated>2026-12-02T12:47:46.000Z</updated>
+        <summary type="html"><![CDATA[对美国 2023 年新确诊的 18 岁及以上肺癌成年患者的分析显示，13% 的患者从未吸过烟。2023 年有 106,029 名患者新确诊肺癌，平均年龄 69.1 岁，女性 54,514 人，男性 51,515 人，西裔 4,583 人，非西的亚裔 3,964 人，非西黑人 12,191 人，非西白人 83,284 人，从未吸烟者有 14,146 人（占 13.3%），既往吸烟者有 51,386 人，当前吸烟者 40,497 人。从未吸烟的女性患者有 9,589 人，远多于男性的 4,557 人，其中亚裔女性患者有  77.9%  的人从未吸烟，比例最高。从未吸烟者更可能居住在大型的都市地区，PM2.5 水平也可能更高。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 年美国人口预计历史上首次减少]]></title>
+        <id>https://www.solidot.org/story?sid=86053</id>
+        <link href="https://www.solidot.org/story?sid=86053"/>
+        <updated>2026-12-02T10:37:25.000Z</updated>
+        <summary type="html"><![CDATA[美国在 2026 年很可能出现史上首次人口萎缩。受特朗普移民政策的影响，人口转折点将比以前预测的提前数十年到来。2023 年美国人口普查局曾预测，美国人口要到 2081 年才会开始萎缩。根据美国企业研究所和布鲁金斯学会对人口流动的最新分析，2026 年美国预计将净减少 61.5 万名移民。即便出生人数仍多于死亡人数，到今年年底美国总人口数仍将出现下降——这是自 1790 年开始统计人口以来的首次。过去两百多年——历经南北战争和大萧条——美国总人口每年都在增长，即便是在 1918 年由于一战在海外部署军队以及流感疫情，常住人口出现过短暂下滑，但总体人口依然呈增势。然而特朗普政府针对合法移民和非法移民的严厉限制措施导致净移民人数转为负值。研究人员估计 2026 年美国人口将减少逾 35 万人。如果移民限制措施持续，2027 年和 2028 年每年还将分别减少约 70 万人。美国目前的总人口约 3.43 亿。研究人员估计，相比每年约 100 万净增移民，移民人数的减少将导致 2026 年 GDP 增速下降 0.16-0.21 个百分点。研究作者指出，移民有助于提升生产力，而移民减少可能会在长期内对生产力产生负面影响。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张]]></title>
+        <id>https://www.appinn.com/jiaotuai-61258/</id>
+        <link href="https://www.appinn.com/jiaotuai-61258/"/>
+        <updated>2026-12-02T10:04:29.000Z</updated>
+        <summary type="html"><![CDATA[兄弟们，最近我发现了个能白嫖顶级生图模型的渠道，不仅效果逆天，而且功能贼多，轻度使用几乎不需要花钱图片。 网站叫「椒图AI」，它是国内头一批上线的 AI 生图平台，记得在谷歌第一代香蕉模型上线前，这个平台就诞生了，我目前也用了快一年了。 基本上圈内做图搞设计的，都知道这个平台，它主打一个功能强、服务]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[赛博领鸡蛋：POK – 支持 PS2、3DS、Wii 等 22 种游戏系统的 iPhone 模拟器]]></title>
+        <id>https://www.appinn.com/pok-emulator/</id>
+        <link href="https://www.appinn.com/pok-emulator/"/>
+        <updated>2026-12-02T09:47:09.000Z</updated>
+        <summary type="html"><![CDATA[又到了赛博领鸡蛋的时间。POK 是一款 iPhone、iPad 游戏模拟器，能玩 PS2、PSP、3DS、NDS、GBA、Wii、GameCube 等平台的游戏。12 月 2 日查看时，国区和美区 App Store 的 PRO 终身内购都显示为 0。@Appinn POK 支持即时存档、金手指、外]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[11 月成为有记录以来首个升温突破 2℃ 的月份]]></title>
+        <id>https://www.solidot.org/story?sid=86052</id>
+        <link href="https://www.solidot.org/story?sid=86052"/>
+        <updated>2026-12-02T09:35:02.000Z</updated>
+        <summary type="html"><![CDATA[欧盟哥白尼气候变化服务中心（C3S）的数据显示，11 月 1 日至 29 日全球平均地表气温比工业化前水平高 2.05℃，使该月成为首个全球平均气温较工业化前水平高出 2℃ 的月份。11 月连续 11 天气温都比工业化前水平高 2℃，其中 11 月 28 日创下比工业化前水平高 2.3℃ 的新温度异常纪录。有记录以来最热的 3 个 11 月都发生在过去 3 年，其中 2023 年 11 月是此前有记录以来最热的 11 月，当月全球平均气温比工业化前水平高 1.74℃，而今年 11 月以惊人幅度打破了纪录。研究人员认为，虽然绝大部分变暖是由人类活动的温室气体排放造成的，但今年太平洋上有记录以来最强的超级厄尔尼诺事件成了额外的变暖“推手”，导致近几个月全球气温飙升。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[小雅 2.0 AI 版？巡影让这一切又回来了：想看什么告诉 AI，自动搜片、转存网盘、追剧]]></title>
+        <id>https://www.appinn.com/mediaryscout/</id>
+        <link href="https://www.appinn.com/mediaryscout/"/>
+        <updated>2026-12-02T09:22:18.000Z</updated>
+        <summary type="html"><![CDATA[还记得小雅吗？ 这一切还要回到2022年，诞生了一款叫做 AList 的工具，它可以聚合阿里云盘、百度网盘、PikPak、WebDav 等 18 款网盘，可以实现文件预览、上传/下载，以及直接播放视频功能。 （由于一些原因，AList 被收购后，开源社区分叉处 Openlist 项目，得以继续维护这]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Steam 用户中使用 Linux 比例达到 4.18%]]></title>
+        <id>https://www.solidot.org/story?sid=86051</id>
+        <link href="https://www.solidot.org/story?sid=86051"/>
+        <updated>2026-12-02T08:45:00.000Z</updated>
+        <summary type="html"><![CDATA[Valve 公布的 2026 年 11 月 Steam 硬件和软件调查显示，玩家运行的操作系统中 Linux 比例达到了 4.18%，比前一个月增长 0.23%。Windows 操作系统的份额略微降至 93.57%，OSX 占 2.25%。英语仍然是最流行的语言，英语用户占 39.50%，其次是简体中文用户占 21.90%，俄语用户占 10.22%。Steam 玩家所用 PC 最流行配置是 16GB 内存，8 核 CPU，以及英伟达 GeForce RTX 5070 显卡和 8GB 显存。玩家使用英特尔 CPU 的比例占 52.05%。AMD 占 47.95%。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[亚马逊发布其首个开放权重模型 Ergo]]></title>
+        <id>https://www.solidot.org/story?sid=86048</id>
+        <link href="https://www.solidot.org/story?sid=86048"/>
+        <updated>2026-12-02T07:13:10.000Z</updated>
+        <summary type="html"><![CDATA[亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模型还提供了一个加速模式（turbo mode），输出的 token 数能达到原来的五倍，从每秒 400 个提高到 2000 个是甚至 2200 个 token。AWS 芯片业务副总裁 Ron Diamant 表示 Ergo 可以与 Anthropic 的 Claude 或 OpenAI 的 GPT 形成互补，部分用例可选择 Claude，如果需要缩短单次任务耗时并降低单次任务成本可用 Ergo。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[沃伦·巴菲特去世，享年 96 岁]]></title>
+        <id>https://www.solidot.org/story?sid=86047</id>
+        <link href="https://www.solidot.org/story?sid=86047"/>
+        <updated>2026-12-02T06:38:47.000Z</updated>
+        <summary type="html"><![CDATA[伯克希尔·哈撒韦宣布其最大股东和前 CEO 沃伦·巴菲特（Warren Buffett）于 12 月 1 日去世，享年 96 岁。有奥马哈先知（Oracle of Omaha）之称的巴菲特凭借严谨的长期价值投资理念，积累了逾 1600 亿美元的个人财富。他留下的一句广为人知的投资信念是：“我们最喜欢的持有期限是永远。”尽管拥有巨额财富，巴菲特始终保持着简朴生活方式。2010 年他与比尔盖茨共同发起了捐赠誓言（The Giving Pledge），鼓励亿万富翁们捐出自己的财富用于慈善事业。2006 年巴菲特宣布计划捐赠 370 亿美元，主要通过比尔和梅琳达盖茨基金会。到 2021 年辞去盖茨基金会理事职务时他向 5 个基金会捐赠了 410 亿美元的伯克希尔股票。他于 2025 年底从伯克希尔哈撒韦公司 CEO 的职位上退休。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[satmux – 为飞机上的 Wi-Fi 加速，最高提速5.2倍]]></title>
+        <id>https://www.appinn.com/satmux/</id>
+        <link href="https://www.appinn.com/satmux/"/>
+        <updated>2026-12-02T06:13:22.000Z</updated>
+        <summary type="html"><![CDATA[首先声明，青小蛙还没用过机上 Wi-Fi 😭 不过，有开发者嫌飞机上的 Wi-Fi 太慢，专门写了一个加速器工具。 satmux 是一款专门针对高延迟卫星网络设计的开源网络加速工具，通过在地面部署一台中转服务器，减少卫星网络中的重复通信，让飞机上的 Wi-Fi 变得更好用。 在开发者的实际飞行测试中]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Michael Caine 爵士去世，享年 93 岁]]></title>
+        <id>https://www.solidot.org/story?sid=86046</id>
+        <link href="https://www.solidot.org/story?sid=86046"/>
+        <updated>2026-12-02T05:48:30.000Z</updated>
+        <summary type="html"><![CDATA[Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters
+）》和《苹果酒屋法则（The Cider House Rules）》，后期以配角出演了克里斯托弗·诺兰执导的多部电影，其中包括《蝙蝠侠》系列、《盗梦空间》 和《星际穿越》等。他因为《汉娜姐妹》和《苹果酒屋法则》的表演两度荣获奥斯卡配角奖。Caine 于 1933 年 3 月 14 日出生在伦敦 Rotherhithe，母亲是女佣父亲是鱼场搬运工，他从 10 岁起就接触表演。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[又降价了！Mac 经典系统监控工具 iStat Menus 7，终身授权仅需 35 元]]></title>
+        <id>https://www.appinn.com/bundlehunt-26bf-istat-menus-7/</id>
+        <link href="https://www.appinn.com/bundlehunt-26bf-istat-menus-7/"/>
+        <updated>2026-12-02T03:46:54.000Z</updated>
+        <summary type="html"><![CDATA[iStat Menus 7 是一款老牌的 macOS 高级系统监控工具，以设计美观、实用著称，它可以在菜单栏中实时显示 CPU、GPU、内存、网络、磁盘、电池、温度、天气、星空等系统信息。@Appinn 目前正在 BundleHunt 黑五特价，终身授权只需要 4.99 美元，约合人民币 33 元，]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[alpha()]]></title>
         <id>https://css-tricks.com/?page_id=398844</id>
@@ -1149,198 +1328,6 @@ Dev Material Archive originally handwritten and published with love on CSS-Trick
         <summary type="html"><![CDATA[GLP-1 减肥药如 Ozempic 和 Wegovy 会抑制服用者的食欲，如果这种药物能普及，那么抑制食欲减少粮食会带来巨大的环境影响。研究人员估计，如果肥胖成年人广泛服用 GLP-1，预计到 2050 年热量摄入的减少每年可预防多达 660 万例死亡，同时释放多达 3200 万公顷的农业用地。如果热量摄入减少的同时转向健康饮食结构，那么到 2050 年每年可避免多达 700 万例死亡，同时释放约 4600 万公顷的农业用地。全球各地的粮食系统是相互关联的。世界部分地区的粮食需求下降，会波及其他地区的农业、贸易和食品价格，从而影响到未服用 GLP-1 药物的人群。]]></summary>
         <author>
             <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[天文学家首次观察到恒星吞噬伴星并爆炸的过程]]></title>
-        <id>https://www.solidot.org/story?sid=85966</id>
-        <link href="https://www.solidot.org/story?sid=85966"/>
-        <updated>2026-11-23T10:10:43.000Z</updated>
-        <summary type="html"><![CDATA[天文学家利用韦伯望远镜首次直接观察到仙女座的一颗巨大恒星吞噬伴星并爆炸的过程。当恒星演化至生命晚期，体积会急剧膨胀，可能吞噬附近轨道上的任何天体，在一个双星系统中，这被称为“共有包层阶段”。第一颗恒星外层会将自己的核心与第二颗恒星共同包裹，第二颗恒星不断损失轨道能量和角动量，释放的能量可加热并抛射包层。系统要么留下紧密双星，要么两颗恒星彻底并合。哥伦比亚大学天文学家分析了 AT 2025abao 事件的多阶段观测数据。该事件表现为仙女座星系中的一个爆发性光斑。研究显示，其前身正是一个双星系统：第一颗恒星（主星）质量约为太阳的 7 倍，半径约为太阳的 350 倍，光度约为太阳的 1.8 万倍；第二颗恒星（伴星）质量约为太阳的 0.7倍。201 8年，伴星进入主星外层，此后约 7 年间不断向内旋近，这一过程仅经历约 7 圈轨道运动。2023 年，研究团队从大量数据中发现该系统异常增亮，并持续监测。2025 年 10 月，系统发生强烈爆发，抛射出约 0.1—0.2 个太阳质量的物质。韦伯布空间望远镜随后在爆发峰值后约 47 天开展观测，帮助研究团队分析系统爆发前、爆发期间及爆发后的状态。综合这些数据，他们认为伴星可能已与主星并合。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[BepiColombo 探测器进入水星轨道]]></title>
-        <id>https://www.solidot.org/story?sid=85965</id>
-        <link href="https://www.solidot.org/story?sid=85965"/>
-        <updated>2026-11-23T09:42:47.000Z</updated>
-        <summary type="html"><![CDATA[欧洲 ESA 和日本 JAXA 合作的水星探索项目 BepiColombo 以意大利数学家 Giuseppe Colombo 的名字命名，探测器于 2018 年 10 月发射，原计划在六次飞掠水星之后于 2025 年 12 月进入水星轨道。但第四次飞掠水星前推进器出现故障，地面任务规划人员不得不修订时间表。ESA 于 11 月 22 日宣布已将 BepiColombo 计划的两台探测器送入环绕水星的轨道，并确认成功入轨。两台探测器分别为日本的“澪”（MIO）和欧洲的MPO。由两台探测器进行环绕的全球首次水星观测最快将于明年春季启动。受太阳的影响，抵达水星难度很高，因此已实施 9 次利用天体引力改变前进方向的引力弹弓，包括地球 1 次、金星 2 次、水星 6 次，整个飞行历时 8 年，累计航程超过 100 亿公里。水星是距离太阳最近的行星，受到太阳风和高温环境的强烈影响。MPO将探测水星表面地形等情况，“澪”将对磁场及其与太阳风的相互作用等进行调查。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[微软 To Do 要关闭了，奇妙清单创始人早就做了替代品：Superlist]]></title>
-        <id>https://www.appinn.com/superlist-start/</id>
-        <link href="https://www.appinn.com/superlist-start/"/>
-        <updated>2026-11-23T09:33:41.000Z</updated>
-        <summary type="html"><![CDATA[用户喜欢什么，微软就关掉什么。这似乎已成为一种魔咒，微软千万不能有好用的工具，不然转头就要关掉。 在微软宣布要关闭 To Do 之后，用户开始反弹，在微软博客下发出灵魂拷问： 青小蛙也是 To Do 用户，有200多项任务在里面，虽然不一定每项任务都会去完成 😂 但放在那里，就是一种安心啊 结果现在]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[日本人口年龄中位数首次超过 50 岁]]></title>
-        <id>https://www.solidot.org/story?sid=85964</id>
-        <link href="https://www.solidot.org/story?sid=85964"/>
-        <updated>2026-11-23T08:41:39.000Z</updated>
-        <summary type="html"><![CDATA[日本 2025 年的国势调查显示，日本人口年龄中位数首次超过 50 岁，半个世纪里上升了约 20 岁。日本每 5 年进行一次国势调查。2025 年的调查结果（截至 10 月 1 日，包括外国人在内的总人口）显示，日本人口年龄中位数为 50.5 岁。2020 年这一数字为 48.5 岁。1940 年和 1950 年，日本人口年龄中位数均为 22 岁左右，1975 年为 30.6 岁。根据联合国的《2024 年世界人口展望》，美国和英国的人口年龄中位数为 40 岁左右，印度不到 30 岁。15 岁以下儿童占日本总人口的比例为 10.9%，创历史最低水平。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[COP31 气候谈判未达成任何共识]]></title>
-        <id>https://www.solidot.org/story?sid=85963</id>
-        <link href="https://www.solidot.org/story?sid=85963"/>
-        <updated>2026-11-23T08:01:23.000Z</updated>
-        <summary type="html"><![CDATA[经过两周密集谈判和两天加时磋商，第三十一届联合国气候变化大会（COP31）周日在土耳其安塔利亚落下帷幕。由于各方围绕化石燃料问题分歧严重，谈判陷入僵局，最终未能就气候协议达成共识。围绕化石燃料问题，各方谈判持续陷入僵局，因而无法就最终文本达成一致。欧盟谈判代表表示，如果最终协议不提及摆脱化石燃料他们就无法接受该协议，欧盟代表团随后退场。巴拿马以及马绍尔群岛等岛国也都表达了反对意见。巴拿马代表认为，最终文本削弱了此前达成的决定，也未能体现确保 1.5℃ 目标仍有实现可能所需的紧迫行动。马绍尔代表警告说，协议辜负了那些处于应对气候变化第一线的国家，接受这份文本无异于背叛本国人民。马绍尔群岛代表还批评所谓的“虚假解决方案”，强调必须加快摆脱化石燃料的步伐，并提供更有力的资金支持。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[微软 WinGet 开始支持 MCP：以后安装 Windows 软件，直接告诉 AI 就行了]]></title>
-        <id>https://www.appinn.com/winget-mcp-server/</id>
-        <link href="https://www.appinn.com/winget-mcp-server/"/>
-        <updated>2026-11-23T07:19:28.000Z</updated>
-        <summary type="html"><![CDATA[在 Windows 上安装软件，一般是下载，然后双击安装包，再一步步点击「下一步」。 其实，你还可以在 Windows 的终端中，直接输入以下命令，来安装 Firefox 浏览器： 这是微软早就提供的免费软件包管理器：WinGet（Windows Package Manager），可以通过一条命令搜]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GTA 6 如何在游戏中刻画电动汽车？]]></title>
-        <id>https://www.solidot.org/story?sid=85961</id>
-        <link href="https://www.solidot.org/story?sid=85961"/>
-        <updated>2026-11-23T07:09:41.000Z</updated>
-        <summary type="html"><![CDATA[GTA 系列以镜像复制现实世界著称。2013 年上市的 GTA 5 中电动汽车还是恶搞的对象，开车速度太快还会过热。但上周上市的 GTA 6 中电动汽车已经成为司空见惯的东西了，被恶搞的反而是尝试将皮卡停在充电位试图加油的人了。GTA 6 是以现实中的美国佛罗里达州（在游戏中虚构为 Leonida）以及迈阿密（Vice City）为蓝图刻画的。和现实中一样，城里的电动汽车比岛礁区 Keys 更常见。燃油车需要加油站，电动汽车需要充电桩，游戏中电动汽车的续航里程与燃油车基本一致，充电和加油时间也差不多，充电既迅速又便宜，完全没有里程焦虑。在游戏中，一辆外形类似特斯拉 Model 3 的电动汽车在满电的情况下沿着高速公路环线能行使 20 分 23 秒，而 Banshee 跑车只能行使 18 分 31 秒，老皮卡最长 29 分 08 秒。游戏地图标记了 120 个充电站，而加油站仅有 57 个。现实中的佛罗里达州当然有更多的加油站，据统计该州有逾 10500 个加油站，而充电站是 3267 个，GTA 6 颠倒了这一比例。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PostgreSQL 19 释出]]></title>
-        <id>https://www.solidot.org/story?sid=85960</id>
-        <link href="https://www.solidot.org/story?sid=85960"/>
-        <updated>2026-11-23T06:30:29.000Z</updated>
-        <summary type="html"><![CDATA[PostgreSQL 项目释出了 v19。主要变化包括：新 REPACK 命令回收磁盘空间重组表内容，提升查询性能，REPACK(CONCURRENTLY)命令则能在不中断现有操作的情况下优化表；pg_plan_advice 扩展能更好控制计划稳定性和提升查询性能；改进 I/O 工作进程数量自动伸缩、外键检查、规划与执行优化等方面的性能；当 wal_level 设为 replica 时无需重启服务器启用逻辑复制；支持序列值逻辑复制；等等。更多可浏览发布公告。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Parallels Desktop 27 最新优惠，黑五史低 249元/年，：在 Mac 上运行多个操作系统]]></title>
-        <id>https://www.appinn.com/parallels-desktop-27/</id>
-        <link href="https://www.appinn.com/parallels-desktop-27/"/>
-        <updated>2026-11-23T02:52:38.000Z</updated>
-        <summary type="html"><![CDATA[Mac 用户熟悉的虚拟机软件 Parallels Desktop 27 迎来黑五优惠，限时五折。 Parallels Desktop 是老牌的 Mac 虚拟机软件，可以让 Mac 直接运行 Windows 11、Linux，甚至再运行一台 macOS。 并且在切换电脑时，就像普通应用一样。无需重启电]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[发现频道：10款大家发现的好评软件[2026年第47期]]]></title>
-        <id>https://www.appinn.com/faxian-top10-2647/</id>
-        <link href="https://www.appinn.com/faxian-top10-2647/"/>
-        <updated>2026-11-23T01:00:34.000Z</updated>
-        <summary type="html"><![CDATA[最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 水杉输入法。 英文名：MSIME(Meta Sequoia Input Method Editor) 链接：https://meta.appinn.net/t/96319 适用平台：Windows10、11 一]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic 到 2028 年使用的电力 98% 来自化石燃料]]></title>
-        <id>https://www.solidot.org/story?sid=85959</id>
-        <link href="https://www.solidot.org/story?sid=85959"/>
-        <updated>2026-11-22T15:32:03.000Z</updated>
-        <summary type="html"><![CDATA[美国的 AI 数据中心越来越依赖自己的发电设施供电，而这些发电设施基本上绝大多数使用化石燃料。目前规划中的数据中心发电设施装机容量高达 177 GW——足以满足美国 65% 家庭的用电需求。研究人员调查了刚刚上市的 AI 公司 Anthropic 的用电需求。他们发现 Anthropic 未在美国承诺使用任何可再生能源，它近期斥资 34 亿美元承诺采购 1.7 GW 的燃气发电设备。与 Anthropic 签署算力合同的美国数据中心提供商绝大部分将使用化石燃料提供电力。研究人员估计，到 2028 年 Anthropic 约 87% 的电力将来自天然气，11% 来自煤炭。Anthropic 数据中心设施电力消耗所产生的二氧化碳排放总量可能达到每年 1700 万到 3800 万公吨二氧化碳当量，中值排放量 3200 万公吨。到 2030 年排放量可能还会翻倍。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[《GTA 6》已出现早期 PC 开源移植项目：Leonida]]></title>
-        <id>https://www.appinn.com/gta-6-pc-port-leonida/</id>
-        <link href="https://www.appinn.com/gta-6-pc-port-leonida/"/>
-        <updated>2026-11-22T13:26:10.000Z</updated>
-        <summary type="html"><![CDATA[《GTA 6》还没登陆 PC，已经有人开始研究，如何让 Xbox Series 版本直接在 Windows 电脑上运行。 此前《赛尔代传说·时之笛》的开发者最近放出了一个名为 Leonida 的开源项目，继续通过「静态重编译」技术，将 Xbox Series 版《GTA 6》转换成可以在 Windo]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Waymo 无人驾驶出租车因旧金山洪水而陷入困境]]></title>
-        <id>https://www.solidot.org/story?sid=85958</id>
-        <link href="https://www.solidot.org/story?sid=85958"/>
-        <updated>2026-11-22T12:01:39.000Z</updated>
-        <summary type="html"><![CDATA[无人驾驶汽车暂时还无法应付洪水淹没道路的情况：今年早些时候 Waymo 的无人驾驶出租车因亚特兰大的洪水而受困；本周旧金山遭遇强降雨，多处街道被淹，这也导致了多辆 Waymo 汽车受困。Golden Gate Park Panhandle 
-旁的 Oak 街有两条车道被淹，积水从井盖涌出，Waymo 汽车停在了井盖前，堵住了一条可通行的车道，迫使后面的汽车从水更深的车道绕路。一名 Waymo 乘客搭乘出租车从 North Beach 到 Mission Bay，整个行程耗时一个半小时，无人出租车遭遇积水路段先后靠边停车约 10 次。Waymo 随后暂停了当天所有服务。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stullensimulator – 一个认真到离谱的三明治模拟器]]></title>
-        <id>https://www.appinn.com/stullensimulator/</id>
-        <link href="https://www.appinn.com/stullensimulator/"/>
-        <updated>2026-11-22T11:39:15.000Z</updated>
-        <summary type="html"><![CDATA[Stullensimulator 是一个德国开发者制作的免费网页小游戏，专门模拟一件事：往一片面包上涂酱、放食材，制作开放式三明治。@Appinn 开发者还说：涂一片面包。仅此而已。 听起来非常无聊，但它还有相当认真的物理模拟。 有哪些有趣的地方？ 操作指南 别人做的三明治 最后，你做好的三明治，还]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[地球捕获了一颗迷你月球]]></title>
-        <id>https://www.solidot.org/story?sid=85957</id>
-        <link href="https://www.solidot.org/story?sid=85957"/>
-        <updated>2026-11-22T10:31:07.000Z</updated>
-        <summary type="html"><![CDATA[地球引力在今年四月捕获了一颗迷你小行星。这颗直径约 2 米的迷你月球将在地球轨道上一直停留到 12 月初，之后它将摆脱地球引力继续沿着绕太阳的轨道运行。由于其极其微小且暗淡，天文学家花了数周时间才确认它并非报废的人造卫星或卫星碎片。负责跟踪太阳系内小行星、彗星等天体的国际天文学联合会小行星中心在 10 月下旬将其命名为 2026 QQ8。地球其实并不缺乏迷你月球，天文学家曾多次用该名称描述被地球引力捕获的小行星：在地球轨道上停留约一年的 2006 RH120，绕地球运行约三年 2020 CD3。小行星中心主任 Matthew Payne 表示，
-平均而言，在任何给定时刻，地球附近很可能存在类似的天体，它们通常会停留几周或几个月。由于此类天体难以察觉，因此记录下来的数量相对较少。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[丰田尼桑本田同意标准化零部件以降低成本]]></title>
-        <id>https://www.solidot.org/story?sid=85956</id>
-        <link href="https://www.solidot.org/story?sid=85956"/>
-        <updated>2026-11-22T10:05:07.000Z</updated>
-        <summary type="html"><![CDATA[日本三大汽车制造商丰田、尼桑和本田同意推进零部件标准化以降低制造成本。短期内标准化工作将从三个方面入手：统一钢材的质量标准、规范塑料和树脂的相关技术要求，统一线束的颜色编码方案。未来标准化范围将扩大至整车的更多零部件。选择这三个方面作为首批标准化对象，是因为它们通常不被消费者注意到，不会影响各大品牌的身份认同。而这三个方面在汽车制造商的生产成本中占比较大，采取标准化能带来立竿见影的成本削减效果。日本汽车制造商正面临来自中国汽车制造商日益激烈的竞争。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RackNerd 2026 黑五特价 15.98 刀/年，高性价比（廉价）VPS 提供商，支持支付宝、银联卡[2026.11.22]]]></title>
-        <id>https://www.appinn.com/racknerd-cheap-vps-latest-deals/</id>
-        <link href="https://www.appinn.com/racknerd-cheap-vps-latest-deals/"/>
-        <updated>2026-11-22T08:29:06.000Z</updated>
-        <summary type="html"><![CDATA[RackNerd 是一家高性价比（廉价）VPS 提供商，最近上架黑五优惠，可选多地机房，售价 15.98 美元/年，折合人民币 107 元/年。@Appinn 2026年黑五特别优惠 RackNerd 上线了2026年黑五优惠页面（RackNerd BlackFriday VPS Specials）]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[《塞尔达传说：王国之泪》PC 原生版 TotK Recomp 0.5.0 更新：支持插帧、自由视角、快速存档]]></title>
-        <id>https://www.appinn.com/totk-recomp-0-5-0/</id>
-        <link href="https://www.appinn.com/totk-recomp-0-5-0/"/>
-        <updated>2026-11-22T07:37:24.000Z</updated>
-        <summary type="html"><![CDATA[《塞尔达传说：王国之泪》PC（Windows/Linux）原生移植项目 TotK Recomp 发布了 v0.5.0 版本。 这次更新带来了 AMD FSR 3.1、帧生成、自由视角、快速存档等新功能，还有不少性能优化。 新增 AMD FSR 3.1，支持游戏插帧 新版本内置了 AMD FSR 3.]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Strata 0.2.18 新增 220B 开源大模型 Hy4-Flash，门槛上涨至 64GB 内存]]></title>
-        <id>https://www.appinn.com/strata-0-2-18/</id>
-        <link href="https://www.appinn.com/strata-0-2-18/"/>
-        <updated>2026-11-22T07:06:33.000Z</updated>
-        <summary type="html"><![CDATA[本地大模型运行工具 Strata 更新到了 0.2.18，新增了对腾讯混元 Hy4-Flash 的原生支持。不过，入门内存已经增加至 64GB。@Appinn Strata 是一个可以让普通家用电脑也能比较快速的运行开源大模型的工具，主要支持 Qwen3.8-Fl1sh-Next、Qwen3.6-3]]></summary>
-        <author>
-            <name>青小蛙</name>
         </author>
     </entry>
     <entry>
