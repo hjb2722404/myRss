@@ -12,6 +12,16 @@
       "siteUrl": "https://www.appinn.com",
       "articles": [
         {
+          "id": "https://www.appinn.com/ai-post-quantum-cryptography/",
+          "author": "青小蛙",
+          "description": "12 月 3 日更新：Cloudflare CEO 点名 RSA 和 ECC Cloudflare CEO Matthew Prince 在 X 上表示： 当有网友询问哪些系统可能受到影响时，他进一步回复： 也就是说，真正促使八家科技公司紧急发表联合声明的研究成果，还没有公开。 目前可以确定的是，A",
+          "link": "https://www.appinn.com/ai-post-quantum-cryptography/",
+          "publishedOn": "2026-12-03T07:53:36.000Z",
+          "wordCount": 2622,
+          "title": "AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/AI破解联合声明之谜.jpg"
+        },
+        {
           "id": "https://www.appinn.com/jiaotuai-61258/",
           "author": "青小蛙",
           "description": "兄弟们，最近我发现了个能白嫖顶级生图模型的渠道，不仅效果逆天，而且功能贼多，轻度使用几乎不需要花钱图片。 网站叫「椒图AI」，它是国内头一批上线的 AI 生图平台，记得在谷歌第一代香蕉模型上线前，这个平台就诞生了，我目前也用了快一年了。 基本上圈内做图搞设计的，都知道这个平台，它主打一个功能强、服务",
@@ -320,36 +330,6 @@
           "wordCount": 2510,
           "title": "Ladybird（瓢虫）- 不用 Chromium，独立内核的开源浏览器：只开发网页浏览器，别的什么都不做。",
           "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/Ladybird-E6B58FE8A788E599A8-E4B893E6B3A8E7BD91E9A1B5-E7AE80E6B481E5BC80E6BA90.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/windows-11-new-native-search/",
-          "author": "青小蛙",
-          "description": "万万没想到，Windows 11 的搜索功能，居然也有变好用的一天！ 微软推出了全新的 Windows 11 系统搜索功能（测试），抛弃了此前使用的 WebView2 网页技术，使用原生 WinUI 3 重写。 最直观的变化就是：不卡顿、速度快、低内存占用。 有媒体测试，新版搜索的内存占用仅为二十多",
-          "link": "https://www.appinn.com/windows-11-new-native-search/",
-          "publishedOn": "2026-11-24T05:55:12.000Z",
-          "wordCount": 2710,
-          "title": "全新 Windows 11 系统搜索：速度快、不卡顿、内存占用低，用了都说好",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/Win11E6909CE7B4A2E78495E696B0E4BD93E9AA8C-offsetof.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/koofr-1tb/",
-          "author": "青小蛙",
-          "description": "2026年11月24日更新：再次出现 129.99 美元优惠，使用 KOOFR 优惠码： 2026年7月12日更新：再次打开，使用 KOOFR 优惠码可享受优惠。 2026年5月26日更新：再次开启打折，使用 Koofr 优惠码可购买 1TB 终身服务，129美元。 青小蛙主要用来当备份服务器的，使",
-          "link": "https://www.appinn.com/koofr-1tb/",
-          "publishedOn": "2026-11-24T03:24:23.000Z",
-          "wordCount": 2609,
-          "title": "Koofr 云存储：免费 10GB 空间，支持 WebDAV、Rclone｜终身订阅 1TB 特价129.9美元【再次】",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/04/cover-1775714882993-1.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/upload2shell-cve-2026-125396/",
-          "author": "青小蛙",
-          "description": "一个普通的图片上传功能，竟然可能成为攻击者控制服务器的入口。 近日，安全研究人员公开了名为 Upload2Shell 的高危漏洞研究，影响范围极广，涉及 WordPress、Roundcube 网页邮箱、MediaWiki、DokuWiki、CUPS 打印服务，以及广泛使用的图像处理工具 Pillo",
-          "link": "https://www.appinn.com/upload2shell-cve-2026-125396/",
-          "publishedOn": "2026-11-24T03:08:20.000Z",
-          "wordCount": 2518,
-          "title": "高危漏洞 Upload2Shell 公开：上传图片即可入侵服务器｜CVE-2026-125396，8.5 分",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/11/E4B88AE4BCA0E59BBEE78987E5BC95E58F91E69C8DE58AA1E599A8E585A5E4BEB5E58DB1E69CBA.jpg"
         }
       ]
     },
@@ -358,6 +338,16 @@
       "feedUrl": "https://css-tricks.com/feed/",
       "siteUrl": "https://css-tricks.com",
       "articles": [
+        {
+          "id": "https://css-tricks.com/?page_id=394943",
+          "author": "Gabriel Shoyombo",
+          "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
+          "publishedOn": "2026-12-03T16:26:16.000Z",
+          "wordCount": 3484,
+          "title": "translate3d()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
         {
           "id": "https://css-tricks.com/?p=396152",
           "author": "Geoff Graham",
@@ -427,26 +417,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396490",
-          "author": "Steve Frenzel",
-          "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/using-frontend-fallbacks/",
-          "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3205,
-          "title": "Using Fallbacks for a Robust Front-End",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398239",
-          "author": "Geoff Graham",
-          "description": "A new resource resurrecting lost web-dev articles and posts:\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to \n…\nDev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/dev-material-archive/",
-          "publishedOn": "2026-11-23T14:18:50.000Z",
-          "wordCount": 1832,
-          "title": "Dev Material Archive",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
         }
       ]
     },
@@ -455,6 +425,16 @@
       "feedUrl": "http://www.ruanyifeng.com/blog/atom.xml",
       "siteUrl": "http://www.ruanyifeng.com/blog/",
       "articles": [
+        {
+          "id": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+          "author": null,
+          "description": "这里记录每周值得分享的科技内容，周五发布。...",
+          "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+          "publishedOn": "2026-12-04T00:08:05.000Z",
+          "wordCount": null,
+          "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+          "imageUrl": null
+        },
         {
           "id": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
           "author": null,
@@ -489,6 +469,126 @@
       "feedUrl": "https://www.solidot.org/index.rss",
       "siteUrl": "https://www.solidot.org",
       "articles": [
+        {
+          "id": "https://www.solidot.org/story?sid=86071",
+          "author": null,
+          "description": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如何，储存细胞的膜以及参与水反应的酶均保持一致。成像结果显示，即便在水合状态下，储存细胞也密集排布着细胞膜、蛋白质以及多种此前从未被报道过的结构，其中一种细胞器被研究人员命名为“tardisome”。失水后，细胞排布更为紧密，呈现与玻璃相似的性质。储存细胞中还挤满了负责合成蛋白质的结构——核糖体，其中多数处于休眠状态。干燥条件下，所有核糖体停止工作，不再生成任何蛋白质；研究人员补水后，一小部分核糖体重新激活、恢复运转，其余仍保持惰性。",
+          "link": "https://www.solidot.org/story?sid=86071",
+          "publishedOn": "2026-12-03T14:16:25.000Z",
+          "wordCount": 295,
+          "title": "水熊虫如何在无水条件下存活 30 年",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86070",
+          "author": null,
+          "description": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方式，要么进行多次发射；但两种方案都受到火箭整流罩尺寸的限制。DARPA 于 五年前启动了 NOM4D 项目，旨在为太空中的材料加工、制造和设计提供概念验证。迄今 DARPA 在 NOM4D 项目上投入了 3900 万美元。参与项目的两个团队分别来自加州理工和伊利诺伊大学厄巴纳-香槟分校（UIUC）。此次发射的就是 UIUC 的管材制造演示。在轨道上制造管材然后组装成桁架结构。",
+          "link": "https://www.solidot.org/story?sid=86070",
+          "publishedOn": "2026-12-03T14:00:58.000Z",
+          "wordCount": 319,
+          "title": "DARPA 测试轨道装配和制造",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86069",
+          "author": null,
+          "description": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮水平比 2011-2016 年间的水平高  7.4%。这一结果是在排除了年龄、BMI、吸烟、饮酒、糖尿病以及其它可能影响性激素的健康因素后得出的。这一结果对近期部分科学家的警告提出了挑战——这些科学家警告人类正面临一场全球性的男性生殖健康危机。这一男性危机可能并不存在。",
+          "link": "https://www.solidot.org/story?sid=86069",
+          "publishedOn": "2026-12-03T13:25:53.000Z",
+          "wordCount": 292,
+          "title": "美国男性的睾酮水平过去十年略有上升",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86068",
+          "author": null,
+          "description": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。亚马逊此前已经预订了逾 100 次的火箭发射合同，签订的火箭公司包括了 ULA、欧洲阿丽亚娜，以及 Blue Origin 和 SpaceX，这些发射合同将把逾 3200 颗宽带卫星送入轨道，建立亚马逊第一代 LEO 宽带卫星星座。最新的合同旨在建立第二代 LEO 星座。目前亚马逊 LEO 星座在轨卫星总数为 432 颗，该公司未来几周将启动卫星宽带的初步服务。但服务如果要覆盖全球还需要多轮发射。",
+          "link": "https://www.solidot.org/story?sid=86068",
+          "publishedOn": "2026-12-03T13:09:46.000Z",
+          "wordCount": 344,
+          "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86067",
+          "author": null,
+          "description": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣耀战场》等，用户可通过声音完成游戏操作。报告预计，随着交互型 AI 游戏与世界模型技术持续发展，游戏将能为玩家提供更加丰富的个性化体验。",
+          "link": "https://www.solidot.org/story?sid=86067",
+          "publishedOn": "2026-12-03T10:06:45.000Z",
+          "wordCount": 310,
+          "title": "中国游戏市场收入今年预计突破 3700 亿",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86066",
+          "author": null,
+          "description": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于 2025 年的 24.0% 和 2024 年的 13.4%。",
+          "link": "https://www.solidot.org/story?sid=86066",
+          "publishedOn": "2026-12-03T09:41:36.000Z",
+          "wordCount": 339,
+          "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86065",
+          "author": null,
+          "description": "肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。寻找不依赖传统通路、且副作用更少的新机制，一直是代谢研究的重要方向。发表在《细胞》（Cell）杂志上的一项研究识别出一种此前未被报道的生物活性短肽 BRP3。在小鼠实验中，BRP3 能快速、剂量依赖性地抑制摄食并减轻体重，同时不会引发条件性味觉厌恶或明显的镇静、运动抑制等不良反应，展现出与 GLP-1 不同的神经机制。研究发现，在饮食诱导肥胖的小鼠中，注射 BRP3后 半小时内，进食量比对照组少了约一半，进食的次数没有明显变化。与此同时，研究人员也观察到，外周注射 BRP3 会减慢胃排空。在一项为期 15 天的实验中，饮食诱导肥胖的小鼠使用 BRP3 后体重下降约 10%，使用司美格鲁肽后下降约 15%，两者联用则下降约 20%。目前研究人员还没有找到 BRP3 的受体，也不清楚人体自身产生的 BRP3 在日常食欲调节中扮演什么角色。",
+          "link": "https://www.solidot.org/story?sid=86065",
+          "publishedOn": "2026-12-03T08:58:48.000Z",
+          "wordCount": 310,
+          "title": "科学家发现能抑制食欲的新物质",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86064",
+          "author": null,
+          "description": "受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launcher 安装并启动《堡垒之夜》。目前支持的 Linux 发行版包括 Bazzite、CachyOS、Fedora、Omarchy 和 Ubuntu。Linux 版本的反作弊实现无需安装内核模块，而是依靠现有的 Linux 内核安全特性、eBPF 逻辑以及系统服务。由于需要安全启动（Secure Boot），Steam Deck 和 Steam Machine 尚不支持该反作弊功能。Epic Games 称，球现在在 Valve 那边了。",
+          "link": "https://www.solidot.org/story?sid=86064",
+          "publishedOn": "2026-12-03T08:47:51.000Z",
+          "wordCount": 328,
+          "title": "《堡垒之夜》支持 Linux",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86063",
+          "author": null,
+          "description": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提供了总计约 4100 万美元的资助。",
+          "link": "https://www.solidot.org/story?sid=86063",
+          "publishedOn": "2026-12-03T07:52:47.000Z",
+          "wordCount": 321,
+          "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86062",
+          "author": null,
+          "description": "币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师在比特币交易中附带了英文、中文和韩文信息，指引黑客查看托管在币安服务器上的法院文件。在 23,444 个接收地址中，有 22,122 个（约占 94%）此前未持有任何比特币；其余 1,322 个地址仍有余额。黑客盗取的比特币仍有 18,270 枚 BTC 未动用，价值约 11 亿美元。币安律师向每个地址转发了 294-546 satoshi（比特币最小单位），价值约为 18-33 美分。所有交易的成本不到十分之一枚比特币——支付金额与网络手续费合计约为 5800 美元。",
+          "link": "https://www.solidot.org/story?sid=86062",
+          "publishedOn": "2026-12-03T07:05:41.000Z",
+          "wordCount": 315,
+          "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86060",
+          "author": null,
+          "description": "NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长期安全。",
+          "link": "https://www.solidot.org/story?sid=86060",
+          "publishedOn": "2026-12-03T05:47:58.000Z",
+          "wordCount": 292,
+          "title": "NSA 建议立即转向后量子加密",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86059",
+          "author": null,
+          "description": "研究人员在小行星贝努(Bennu)的样本中发现生命分子的关键组成部分——含磷化合物，为其可能形成过程提供了证据。研究结果表明，这些化合物可能是通过贝努行星体上的地质过程形成。含磷化合物常见于地球上的有机分子中，包括ATP(三磷酸腺苷)、DNA(脱氧核糖核酸)中的核酸、磷脂。其广泛存在表明，这些化合物早在生命起源之前就已大量出现，提示它们是在地球上产生或来自地外。之前很少在小行星这类地外天体上检测到这些含磷化合物。研究人员分析了从贝努带回的样本，发现了含磷有机化合物磷酸酯。在实验室开展的实验表明，将含有无机磷酸盐和甲醇的溶液加热并处理后，可以生成磷酸甲酯。论文作者认为，这些化合物很可能源于水流体与贝努母体上矿物的相互作用，随后的蒸发则助其保存。",
+          "link": "https://www.solidot.org/story?sid=86059",
+          "publishedOn": "2026-12-03T05:10:05.000Z",
+          "wordCount": 293,
+          "title": "小行星 Bennu 发现含磷化合物",
+          "imageUrl": null
+        },
         {
           "id": "https://www.solidot.org/story?sid=86058",
           "author": null,
@@ -1217,136 +1317,6 @@
           "publishedOn": "2026-11-24T14:53:56.000Z",
           "wordCount": 288,
           "title": "基因工程烟草能用于高效合成抗癌药",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85980",
-          "author": null,
-          "description": "根据发表在《Journal of Neuroinflammation》期刊上的一项研究，微小的空气污染颗粒可能会通过改变大脑免疫细胞的行为对大脑造成损害。研究结果表明空气污染是痴呆症的一个诱因。研究人员分析了英国生物样本库（UK Biobank）约 50 万名成年人的数据；该研究数据集对参与者的健康状况进行了长达 14 年的追踪。结果发现，相比生活在污染程度最低的三分之一地区的人群，居住在污染程度最高的三分之一地区的人群，患阿尔茨海默病或相关痴呆症的风险高 25%。在排除了年龄、吸烟、糖尿病等因素的影响后，这一结论依然成立。无论个人患阿尔茨海默病的遗传风险高低，空气污染都会增加其患病风险。研究团队对小鼠展开了进一步实验，让小鼠暴露在污染空气中五个月。结果发现健康的小鼠出现了记忆障碍、血脑屏障受损以及大脑炎症。研究还发现，空气污染改变了小胶质细胞基因的激活状态，干扰了大脑免疫细胞的正常功能。",
-          "link": "https://www.solidot.org/story?sid=85980",
-          "publishedOn": "2026-11-24T14:40:37.000Z",
-          "wordCount": 292,
-          "title": "空气污染是痴呆症的一个诱因",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85979",
-          "author": null,
-          "description": "Mozilla 释出了 Firefox 161。主要新特性包括：对常用功能如复制当前标签页网址等设置快捷键，方法是在地址栏输入 about:keyboard；主题区域新增经典主题，可选择早期版本的 Proton 主题或 Firefox OLED 主题；支持 JPEG XL 图像格式，允许下载前预览完整图像；Windows 版本支持播放 HDR 视频；内置 VPN 功能支持对特定网站设置开启或关闭，允许用户在全局启用 VPN 时将特定网站排除在外；开发者功能包括支持 random() CSS 函数，支持嵌套任意替换函数，支持 CSS Typed Object Model 等等。",
-          "link": "https://www.solidot.org/story?sid=85979",
-          "publishedOn": "2026-11-24T14:22:21.000Z",
-          "wordCount": 320,
-          "title": "Firefox 161 释出",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85978",
-          "author": null,
-          "description": "微软宣布下个版本的 Windows Server—— Windows Server 2028——将移除允许 32 位 Windows 应用运行在 64 位操作系统上的兼容层。这意味着新操作系统不再默认包含 WoW64 兼容层——WoW64 让 32 位应用能在 64 位 Windows 环境中运行。Windows Server 最后一个 32 位版本发布于 2008 年，此后的所有版本均为纯 64 位系统。WoW64 子系统此前一直存在于 64 位 Windows 中，旨在确保 32 位应用能在 64 位系统上继续运行。但在 Windows Server 2028 中，这一 32 位兼容层将转变为可选组件，用户如有需要，可自行手动安装。微软项目经理 Elden Christensen 表示：“我们确实要移除 WoW64 子系统。此举将提升系统的安全性，特别是在防范 32 位恶意程序——这意味着 32 位恶意程序将无法在 Windows Server 2028 上运行。”此外此举也有助于减小操作系统安装后的占用空间。",
-          "link": "https://www.solidot.org/story?sid=85978",
-          "publishedOn": "2026-11-24T14:04:48.000Z",
-          "wordCount": 356,
-          "title": "Windows Server 移除对 32 位应用的支持",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85977",
-          "author": null,
-          "description": "中国载人航天工程办公室星期二（11月24日）宣布，神舟二十四号计划于星期三（11月25日）早上8时18分发射。航天员乘组由汤洪波（指令长）、武毅以及巴基斯坦航天员穆罕默德·齐尚·阿里（载荷专家）组成。其中巴基斯坦航天员穆罕默德·齐尚·阿里（Muhammad Zeeshan Ali）将成为首位到访中国天宫空间站的外籍航天员，执行短期任务后将随神舟二十三号乘组返回地球。航天员汤洪波执行过神舟十二号、神舟十七号载人飞行任务。航天员武毅来自于中国第三批航天员，是首次执行飞行任务。巴基斯坦航天员在轨期间，除参与乘组日常工作外，主要承担中巴合作空间科学实验任务，重点完成实验样品及实验单元的安装，并按计划开展在轨实验。",
-          "link": "https://www.solidot.org/story?sid=85977",
-          "publishedOn": "2026-11-24T10:24:21.000Z",
-          "wordCount": 303,
-          "title": "神舟二十四号计划 25 日 8 时发射",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85976",
-          "author": null,
-          "description": "索尼官方博客周一称，截至 11 月 22 日已有逾 3900 万玩家在 PS5 上体验了 11 月 19 日上市的 GTA6。GTA6 创下了 PlayStation 平台游戏同时在线玩家人数的新纪录，超过了此前多人游戏、免费游戏及单机游戏保持的纪录；累积游戏时长高达 6.83 亿小时，每位玩家平均玩了 17.4 小时；PS5 单日联网激活数量创新高，新激活的 PS5 游戏机中七成玩家选择 GTA6 作为第一款玩的游戏。根据此前 Sensor Tower 的数据，GTA6 在 PS5 和 Xbox 上的销售比是 3：1，如果这一数字正确那么 GTA6 的首周销量可能超过了 5000 万份。",
-          "link": "https://www.solidot.org/story?sid=85976",
-          "publishedOn": "2026-11-24T09:04:43.000Z",
-          "wordCount": 334,
-          "title": "索尼称逾 3900 万玩家玩过了 GTA6",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85974",
-          "author": null,
-          "description": "Alessandro Greco 写道：\n《Tor 解剖（Anatomia di Tor / Onion Routing Anatomy）》由我在意大利发起并负责编辑，已经正式公开发布。这是一本可免费下载的开源技术书籍，介绍 Tor 匿名网络的底层机制：信元、通信通道与电路、分层加密、Onion Services、流量分析及安全边界。\n\n全书包含 31 章、20 个可在私有 Tor 测试网络中复现的实验、176 道附解答练习题和 39 幅技术插图。简体中文版已提供 PDF 和 EPUB，采用 GNU GPL-3.0-or-later 许可；项目独立于 Tor Project。\n\n简体中文版及下载（Zenodo DOI）： https://doi.org/10.5281/zenodo.24207976\n\n开源项目主页： https://github.com/aleff-github/onion-routing-anatomy",
-          "link": "https://www.solidot.org/story?sid=85974",
-          "publishedOn": "2026-11-24T08:02:16.000Z",
-          "wordCount": 327,
-          "title": "解剖 Tor 协议",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85973",
-          "author": null,
-          "description": "Google 提交了一项专利申请，利用它所掌握的关于你的信息，创造一个由 AI 生成的电视频道。该频道将充满为你量身定制的节目：由你本人担任主角，同时还会穿插个性化定制的广告。该专利是 AI 视频技术未来发展方向的最新信号：企业和广告商通过收集大量与你相关的数据，自动生成源源不断、高度精准且完全个性化的内容。该专利被称为 creating a channel of video experiences tailored to a user，通过输入提示词要求大模型为用户生成定制视频，其中用户将扮演主角。生成的视频将是基于用户画像特征、用户最常观看内容的风格和偏好。该频道还会关联广告服务器，为 AI 生成视频插入定制广告。",
-          "link": "https://www.solidot.org/story?sid=85973",
-          "publishedOn": "2026-11-24T07:22:48.000Z",
-          "wordCount": 313,
-          "title": "Google 申请专利为用户量身定制 AI 电视频道",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85972",
-          "author": null,
-          "description": "SerenityOS 项目创始人 Andreas Kling 从 2025 年起带领一个团队开发一款全新的浏览器 Ladybird。Andreas Kling 在诺基亚和苹果工作时从事 WebKit 引擎相关工作。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等将使用第三方库实现，但浏览器引擎不会使用其它浏览器引擎代码。现在 Ladybird 项目释出了第一个 Alpha 版本，支持 Linux 和 macOS 平台。既然是 Alpha 版本，它显然会存在很多问题，部分网站可能不能正常工作，软件也可能会崩溃。开发者欢迎用户将崩溃报告发送给他们。",
-          "link": "https://www.solidot.org/story?sid=85972",
-          "publishedOn": "2026-11-24T06:39:16.000Z",
-          "wordCount": 324,
-          "title": "新浏览器 Ladybird 释出首个 alpha 版本",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85971",
-          "author": null,
-          "description": "基于 Arch Linux、专注于高性能优化的发行版 CachyOS 释出了最新版本 CachyOS November 2026，主要变化是为需要运行反作弊工具的 Linux 多人游戏提供了 Easy Anti-Cheat v2 支持。其它变化包括：用于回滚受损系统的新恢复环境 cachyos-recovery；引入新 UI 的 CachyOS Package Installer v2；取代 KMS 和 nvidia-module-loader 的 cachyos-drm-awaiter，确保在显示管理器启动前已完成加载 GPU 驱动；等等。",
-          "link": "https://www.solidot.org/story?sid=85971",
-          "publishedOn": "2026-11-23T15:37:55.000Z",
-          "wordCount": 327,
-          "title": "CachyOS 支持 Easy Anti-Cheat v2",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85970",
-          "author": null,
-          "description": "救援人员表示，越来越多的年轻远足者因过于依赖 Google Maps 导航而迷路或遇险。救援组织 Wasdale Mountain Rescue Team 在一次救援行动后指出，Google Maps 并非为山区设计的，与纸质地图不同，地图应用无法显示陡峭的突出岩石、山间小径以及能呈现地形三维形态的等高线。救援队一直建议人们使用纸质地图，Google 也这么建议。登山与攀岩教练 Pippa Archer 表示理解使用手机上免费且触手可及的工具所带来的便利，但购买纸质地图和指南针也花不了多少钱。她强调纸质地图上的详细信息对于保障安全至关重要，“它能让你预知行进路线上的地形情况，这是避免迷路的关键。”作为手机导航的备选方案，救援队推荐 OS Maps、Hiiker 或 Outdooractive 等专为远足者设计的应用。手机电池耗尽之后地图应用也没有用武之地了。",
-          "link": "https://www.solidot.org/story?sid=85970",
-          "publishedOn": "2026-11-23T14:50:17.000Z",
-          "wordCount": 315,
-          "title": "越来越多的年轻远足者因过于依赖 Google Maps 迷路或遇险",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85969",
-          "author": null,
-          "description": "仅仅过了 10 天，英伟达宣布重新任命黄仁勋为总裁兼 CEO，重返董事会。董事会主席 Harvey C. Jones 在声明中称，董事会认为黄仁勋是领导英伟达的合适人选，他的复职符合股东、员工、合作伙伴和客户的最大利益。我们对黄仁勋充满信心，期待在他重掌公司领导权后与他携手共事。我们还要感谢 Colette Kress，她在担任临时 CEO 期间表现出色，她也将继续履行其作为英伟达首席财务官的职责。Jones 也将继续担任董事会主席。",
-          "link": "https://www.solidot.org/story?sid=85969",
-          "publishedOn": "2026-11-23T14:30:59.000Z",
-          "wordCount": 300,
-          "title": "英伟达重新任命黄仁勋为 CEO",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85968",
-          "author": null,
-          "description": "Android 安全加固发行版项目 GrapheneOS 指责 Google 恐吓其合作伙伴。摩托罗拉最近与 GrapheneOS 合作推出了首款支持 GrapheneOS 的高端智能手机 Signature 27。GrapheneOS 通过其社交媒体账号指责 Google 向 Android 手机厂商施压，手机厂商因与其合作而受到质询，甚至还遭到了撤销 Google 应用授权的威胁。GrapheneOS 认为 Google 正针对其采取阻挠行动，且打压态势可能会进一步升级。GrapheneOS 认为，Google 的部分行为已触犯美国刑法，其违反反垄断的行为可能导致相关个人面临入狱。该项目希望与美国司法部进行沟通，指出此前针对 Google 的反垄断诉讼未触及该公司最严重的违规行为。他们正寻求支持者帮忙引荐检察官和监管机构，承诺无论未来发生什么，该项目都有足够资源继续运营。GrapheneOS 还指出，目前越来越多的 Android 功能和更新仅限于 Pixel 系列手机，其他硬件合作伙伴落在后面。",
-          "link": "https://www.solidot.org/story?sid=85968",
-          "publishedOn": "2026-11-23T13:58:15.000Z",
-          "wordCount": 326,
-          "title": "GrapheneOS 指责 Google 恐吓其合作伙伴",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=85967",
-          "author": null,
-          "description": "GLP-1 减肥药如 Ozempic 和 Wegovy 会抑制服用者的食欲，如果这种药物能普及，那么抑制食欲减少粮食会带来巨大的环境影响。研究人员估计，如果肥胖成年人广泛服用 GLP-1，预计到 2050 年热量摄入的减少每年可预防多达 660 万例死亡，同时释放多达 3200 万公顷的农业用地。如果热量摄入减少的同时转向健康饮食结构，那么到 2050 年每年可避免多达 700 万例死亡，同时释放约 4600 万公顷的农业用地。全球各地的粮食系统是相互关联的。世界部分地区的粮食需求下降，会波及其他地区的农业、贸易和食品价格，从而影响到未服用 GLP-1 药物的人群。",
-          "link": "https://www.solidot.org/story?sid=85967",
-          "publishedOn": "2026-11-23T12:48:26.000Z",
-          "wordCount": 311,
-          "title": "GLP-1 减肥药或能对环境产生显著影响",
           "imageUrl": null
         }
       ]
