@@ -12,6 +12,26 @@
       "siteUrl": "https://www.appinn.com",
       "articles": [
         {
+          "id": "https://www.appinn.com/totk-pc-recomp-0-5-3/",
+          "author": "青小蛙",
+          "description": "《塞尔达传说：王国之泪》PC 原生重编译项目 TotK PC Recomp 今天发布了 v0.5.3 版本，进一步降低了游戏的硬件要求。在开发者使用一台搭载 i7-9750H 处理器、GTX 1050 Ti 显卡的老款笔记本进行的测试中，三个游戏场景的平均帧率均超过了 60 FPS。 要知道，GTX",
+          "link": "https://www.appinn.com/totk-pc-recomp-0-5-3/",
+          "publishedOn": "2026-12-15T07:17:18.000Z",
+          "wordCount": 2735,
+          "title": "《王国之泪》PC 原生移植版 TotK PC Recomp v0.5.3 发布：性能提升 9%～21%，9 年前的 GTX 1050 Ti 也能跑到 60 FPS",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/E78E8BE59BBDE4B98BE6B3AA-PCE78988E680A7E883BDE58D87E7BAA7E697B6E697B6E5BDA9E5B9B3E58FB0.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/strata-0-2-31/",
+          "author": "青小蛙",
+          "description": "本地大模型运行工具 Strata 发布了 0.2.31 版本，主要完善了上一版本引入的 Qwen4-35B-A3B v3 模型支持，新增 7 款量化模型，并修复了不少影响使用体验的问题。 此次更新也让 macOS 版本追上了 Windows 和 Linux 版本。 鉴于最新的 Qwen4-35B-A",
+          "link": "https://www.appinn.com/strata-0-2-31/",
+          "publishedOn": "2026-12-15T07:03:06.000Z",
+          "wordCount": 2893,
+          "title": "Strata 0.2.31 发布：新增 7 款量化模型，优化模型加载与下载",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/Strata-0.2.31-E696B0E5A29EE6A8A1E59E8BE4B88EE4BC98E58C96.jpg"
+        },
+        {
           "id": "https://www.appinn.com/tailremote/",
           "author": "青小蛙",
           "description": "TailRemote 是一款基于 Tailscale 网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码视频串流，可相互控制。并且还支持用浏览器远程控制电脑。@Appinn 对于使用 Tailscale",
@@ -315,36 +335,6 @@
           "wordCount": 2480,
           "title": "发现频道：10款大家发现的好评软件[2026年第49期]",
           "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/01/Copy-of-appinn-homework-16.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/s2arm/",
-          "author": "青小蛙",
-          "description": "S2Arm 是一款免费、开源的 Switch 游戏自动移植工具，它可以帮你把 Switch 里的游戏，重新编译为 iOS、安卓游戏。@Appinn 注意：S2Arm 本身是一个启动器，游戏需要自己从 Switch 里提取。 原生运行 Switch 游戏 与此前的工具类似： S2Arm 也是原生编译工",
-          "link": "https://www.appinn.com/s2arm/",
-          "publishedOn": "2026-12-06T08:57:23.000Z",
-          "wordCount": 2503,
-          "title": "S2Arm – 在安卓手机上，原生运行 Switch 游戏",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/S2ArmE5AE89E58D93E6898BE69CBAE79585E78EA9SwitchE6B8B8E6888F.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/douyin-cli-47-to-9/",
-          "author": "青小蛙",
-          "description": "12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。 早期版本一口气列出了 47 条命令，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历史和点赞记录，还能管理 AI 分身。 第二天，更新后的 1.0.12 只剩 9 条公开命令，净少了",
-          "link": "https://www.appinn.com/douyin-cli-47-to-9/",
-          "publishedOn": "2026-12-06T08:01:49.000Z",
-          "wordCount": 2917,
-          "title": "抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C886E697A5-15_59_58.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/",
-          "author": "青小蛙",
-          "description": "12 月 5 日，OpenAI、Anthropic 再次罕见地发布了一份联合声明： 这两家 AI 公司正式承认：在测试尚未发布的 AI 模型时，分别发现了保护互联网安全的密码学弱点。 这些弱点存在于底层数学中，而且一直存在，只是以前没有被发现。 我们每天使用的网上银行、手机支付、加密聊天、HTTPS",
-          "link": "https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/",
-          "publishedOn": "2026-12-06T04:31:16.000Z",
-          "wordCount": 2653,
-          "title": "AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/AIE7A0B4E8A7A3E58AA0E5AF86E99481E4B98BE8B09C.jpg"
         }
       ]
     },
@@ -353,6 +343,16 @@
       "feedUrl": "https://css-tricks.com/feed/",
       "siteUrl": "https://css-tricks.com",
       "articles": [
+        {
+          "id": "https://css-tricks.com/?page_id=399644",
+          "author": "Daniel Schwarz",
+          "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+          "publishedOn": "2026-12-15T14:50:05.000Z",
+          "wordCount": 2967,
+          "title": "frame-sizing",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
         {
           "id": "https://css-tricks.com/?p=398198",
           "author": "Geoff Graham",
@@ -438,6 +438,16 @@
       "siteUrl": "https://www.zhangxinxu.com/wordpress",
       "articles": [
         {
+          "id": "https://www.zhangxinxu.com/wordpress/?p=12531",
+          "author": "张 鑫旭",
+          "description": "现代存储三驾马车，IndexedDB之前用得比较多，年中学习了OPFS，今天再学习下CacheStorage，这下终于知道什么情况下该使用哪个技术实现文件存储功能了。",
+          "link": "https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/",
+          "publishedOn": "2026-12-15T13:29:42.000Z",
+          "wordCount": 1765,
+          "title": "查漏补缺，今日学习CacheStorage和navigator.storage",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.zhangxinxu.com/wordpress/?p=12511",
           "author": "张 鑫旭",
           "description": "好消息，和图片一样，音视频元素也支持Loading Lazy懒加载啦，快来看看吧。",
@@ -454,6 +464,116 @@
       "feedUrl": "https://www.solidot.org/index.rss",
       "siteUrl": "https://www.solidot.org",
       "articles": [
+        {
+          "id": "https://www.solidot.org/story?sid=86177",
+          "author": null,
+          "description": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造星原料，就像一间堆满柴火的房间，火却已经熄灭了。既然还有原料，为什么造不出新恒星？恒星要诞生，气体得先在重力作用下聚集，变得足够稠密。但 ALMA 发现，大部分气体都散布在星系外围一片巨大的气体云中。从星系中心算起，这片气体云向外延伸的距离约为恒星分布范围的 40 倍。观测还显示，部分气体似乎正向外流动，韦伯太空望远镜先前也看到一样的迹象。研究团队认为，星系中心的超大质量黑洞可能在活跃时把大量气体推向外围，使星系内一时缺少能形成新恒星的原料。",
+          "link": "https://www.solidot.org/story?sid=86177",
+          "publishedOn": "2026-12-15T16:50:22.000Z",
+          "wordCount": 293,
+          "title": "死亡星系周围仍然有大量气体",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86176",
+          "author": null,
+          "description": "正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间，全球平均气温对厄尔尼诺的响应通常存在3-6个月的滞后，因此当厄尔尼诺事件在年底达到峰值时，全球平均温度异常的峰值会在次年出现。对于中国而言，需要关注 2026 年冬季的气温，由于冬季风减弱使得南部地区水汽输送条件改善，在寒潮天气来临时，可能会导致冰冻雨雪灾害。而更大的风险是 2027 年夏季，在超强厄尔尼诺事件的次年，中国长江流域洪涝风险会大幅增加。例如 1982/1983 年、1997/1998 年两次次超强厄尔尼诺事件，都对中国次年的夏季降水产生了重要影响。1983 年和 199 8年，长江流域先后发生严重洪涝。",
+          "link": "https://www.solidot.org/story?sid=86176",
+          "publishedOn": "2026-12-15T16:45:14.000Z",
+          "wordCount": 305,
+          "title": "超强厄尔尼诺对中国 2027 年的气候意味着什么",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86175",
+          "author": null,
+          "description": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。",
+          "link": "https://www.solidot.org/story?sid=86175",
+          "publishedOn": "2026-12-15T16:06:54.000Z",
+          "wordCount": 304,
+          "title": "韩国全民 AI 服务启用第一天故障频发",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86174",
+          "author": null,
+          "description": "虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Klaus Espenlaub 在回应一则 Pull Request 时说，人都走光了，没有人能更新官方库了。另一名 GitHub 用户称，甲骨文解雇了整个开发团队，放弃了这个项目。对 VirtualBox Git 活跃度的观察发现，自 9 月底以来，其活跃度出现暴跌。9 月以来的大部分活动都是维护性质的工作，而且几乎是由同一个人完成。VirtualBox 核心负责人兼架构师 Knut St.Osmundsen 已于 10 月离职，不再受雇于甲骨文公司，他在该项目上投入了 24 年时间，如今在一家安全公司工作。另一名负责 VirtualBox 内核模块的工程师于 11 月离职，还有多名项目开发者目前处于寻找新工作阶段。",
+          "link": "https://www.solidot.org/story?sid=86174",
+          "publishedOn": "2026-12-15T13:26:34.000Z",
+          "wordCount": 327,
+          "title": "甲骨文可能终止了 VirtualBox 项目开发",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86173",
+          "author": null,
+          "description": "对山东临沂一所公立中学一群平均年龄 13.5 岁、女生占 55% 的 469 名初一和初二学生的调查发现，数学性别刻板印象与数学学习焦虑正相关。数学性别刻板印象程度越高，其数学焦虑感越强，数学学习投入水平越低。女生尤其容易受负面刻板印象的影响，担心自己的表现会印证“女孩数学不好”的刻板标签。而男孩则面临更大的表现数学好的压力，加剧其学习焦虑。研究人员强调，数学性别刻板印象只是导致数学学习焦虑的众多因素之一。",
+          "link": "https://www.solidot.org/story?sid=86173",
+          "publishedOn": "2026-12-15T13:05:19.000Z",
+          "wordCount": 290,
+          "title": "山东研究发现数学性别刻板印象与数学学习焦虑正相关",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86172",
+          "author": null,
+          "description": "数字设备已成为日常生活中的一部分，但过度使用屏幕可能会对心理健康产生负面影响。沙特 Sattam bin Abdulaziz 王子大学的研究人员对本校的本科生展开了一项减少娱乐屏幕使用的实验。80 名学生被随机分配到实验组和对照组。实验组的学生在两周内将非学习类的屏幕使用时间减少 50%，对照组不变。结果显示，实验组参与者的感知压力和负面情绪相比对照组显著降低。研究结果表明，有目的地暂时减少非学习类屏幕使用时间，有助于提升心理健康水平。",
+          "link": "https://www.solidot.org/story?sid=86172",
+          "publishedOn": "2026-12-15T11:47:58.000Z",
+          "wordCount": 290,
+          "title": "减少娱乐性质的屏幕使用有助于改善心理健康",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86171",
+          "author": null,
+          "description": "打包行李或平衡预算之类的任务旨在规定限制内选出最优的组合。这种任务被称为背包问题，属于 NP 完全问题，也就是随着选项的增加，组合数会呈指数级增长。一项对猴子神经元活动的研究发现，猴子会使用类似算法的方法解决背包问题。人类依赖算术去解决背包问题，但猴子显然不会算术。对猴子的背包问题实验发现，大部分情况，猴子采用的是所谓的“贪心算法（greedy algorithm）”，也就是先选价值最高的，接着选下一个，依此类推。但在 30% 的试验中，猴子的选择符合更复杂的算法逻辑，构建并比较多种组合，因此做出决定的时间也更长。研究人员通过植入电极记录了猴子背外侧前额叶皮层 202 个神经元活动数据，该大脑区域在工作记忆和高级认知功能中发挥重要作用。",
+          "link": "https://www.solidot.org/story?sid=86171",
+          "publishedOn": "2026-12-15T11:20:55.000Z",
+          "wordCount": 292,
+          "title": "猴子使用类似算法的方法解决背包问题",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86170",
+          "author": null,
+          "description": "微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。安全公司 ESET 周一报告称发现了一种蠕虫病毒，其设计目的旨在对互联网进行详尽扫描，搜寻存在 NemesIIS 漏洞的服务器，在发现后对其发动攻击。受攻击影响的美国政府机构包括 NASA、能源部、专利局、国家公园管理局，以及橡树岭国家实验室和内华达国家安全基地等政府相关实体。任何安装了 IIS 的 Windows 服务器管理员都应确保服务器已安装所有补丁，检查日志以确认服务器是否已被入侵。",
+          "link": "https://www.solidot.org/story?sid=86170",
+          "publishedOn": "2026-12-15T09:02:26.000Z",
+          "wordCount": 312,
+          "title": "针对微软 IIS 漏洞的攻击在扩大",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86169",
+          "author": null,
+          "description": "Math 55 是哈佛大学面向大一学生的数学选修课，以难度极高和进度极快著称，它包括了 Studies in Algebra and Group Theory (Math 55a)和 Studies in Real and Complex Analysis(Math 55b)。比尔盖茨大一曾选修过 Math 55，最后拿到了 B+ 的成绩，他可能意识到自己的数学天赋并不那么出众，大二他创办了微软。另一位选修过 Math 55 的是最近因为 AI 证明黎曼猜想而引发广泛关注的数学家 Levent Alpöge。今年选修 Math 55 的学生正处于一个特殊时刻，整个数学领域正经历一场重塑。当这批哈佛新生还在读初中时，AI 在基础算术方面的表现甚至不如小学生；当他们读高中时，AI 已能在国际数学奥林匹克竞赛中获得金牌；当他们搬进大学宿舍时，AI 已能解决一系列长期困扰人类的数学难题了。自微积分诞生以来，数学还从未发生过如此巨大的变革。随着 AI 前沿实验室在数学上投入数亿美元，数学成为衡量 AI 技术进步最直观的标尺。选修过 Math 55 的哈佛数学教授 Lauren Williams 认为，仅仅因为 AI 解决了一系列数学猜想就断言数学已死实在太荒诞，还有无数猜想等待人们提出。二十年前 Math 55 只有 11 名学生。而今年的注册人数达到了 70 人，创历史新高。班级性别构成也发生了变化：从最初全部都是男性，转变为约三分之一的学生为女性。今年选修的学生有大约 100 人，但很多学生第二周就退出了。Math 55 禁止学生使用 AI 完成作业，但可以将 AI 作为理解上课内容的辅助工具。教授不再布置课后的测试，改为口试或线下笔试。",
+          "link": "https://www.solidot.org/story?sid=86169",
+          "publishedOn": "2026-12-15T08:14:12.000Z",
+          "wordCount": 362,
+          "title": "AI 如何影响哈佛的 Math 55 课",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86168",
+          "author": null,
+          "description": "微软内部团队用 Rust 语言重写了 Xbox app，将启动时间减少到 1.7 秒。Xbox 业务 CEO Asha Sharma 称，重写后的应用启动时间不到两秒，且内存占用降低了 70%。相比下，目前的 Xbox app 启动需要 10.7 秒，而即将推出的新版本启动时间为 4.6 秒，但暂时不清楚用 Rust 开发的版本何时会推出。Discord 公司最近也在用 Rust 语言重构其桌面和移动客户端，与微软的结果类似，早期测试显示大幅降低了内存占用和减少了启动时间。",
+          "link": "https://www.solidot.org/story?sid=86168",
+          "publishedOn": "2026-12-15T07:24:16.000Z",
+          "wordCount": 334,
+          "title": "微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86166",
+          "author": null,
+          "description": "维基媒体基金会表示自 2025 年 12 月以来硬件成本增至三倍，年度支出从 400-500 万美元增至 1300 万美元。原因众所周知，AI 热下大量建造数据中心，导致全球内存芯片、处理器和数据存储组件短缺。维基媒体基金会管理着大约 2500 台自己的服务器，除了硬件成本，它还面临机器人和数据抓取程序流量激增带来的基础设施压力。基金会警告不断上涨的成本可能会对其未来几年的预算产生深远影响。基金会称其总预算的半数用于支持维基百科运行所需的技术及相关技术人员。维基媒体基金会还计划扩展业务并引入新项目，包括在其基础设施上为受信任的社区开发者提供 LLM 支持，如用于核实维基百科条目中引用的来源是否准确，这意味着需要部署更多服务器，增加包括 GPU 在内的硬件资源。",
+          "link": "https://www.solidot.org/story?sid=86166",
+          "publishedOn": "2026-12-15T07:09:55.000Z",
+          "wordCount": 315,
+          "title": "维基媒体的硬件成本自 2025 年 12 月以来增至三倍",
+          "imageUrl": null
+        },
         {
           "id": "https://www.solidot.org/story?sid=86165",
           "author": null,
@@ -1172,56 +1292,6 @@
           "publishedOn": "2026-12-06T15:46:29.000Z",
           "wordCount": 366,
           "title": "Linux 5.x 系列内核终止支持",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86088",
-          "author": null,
-          "description": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
-          "link": "https://www.solidot.org/story?sid=86088",
-          "publishedOn": "2026-12-05T14:02:35.000Z",
-          "wordCount": 302,
-          "title": "比特币币值跌至 4.1 万美元左右",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86087",
-          "author": null,
-          "description": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 2027 年 4 月启程返回地球前，天问二号将继续实施采样和科学探测。",
-          "link": "https://www.solidot.org/story?sid=86087",
-          "publishedOn": "2026-12-05T13:30:48.000Z",
-          "wordCount": 313,
-          "title": "天问二号完成首次小行星采样",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86086",
-          "author": null,
-          "description": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。法律规定对首次违规行为最高可处以 5000 美元罚款，此后每次违规最高可处以 1 万美元罚款。该法案由众议员 Rick Chavez Zbur 提出，9 月由州长 Gavin Newsom 签署成为法律。",
-          "link": "https://www.solidot.org/story?sid=86086",
-          "publishedOn": "2026-12-05T13:13:29.000Z",
-          "wordCount": 316,
-          "title": "加州居民有权要求与大公司的真人客服对话",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86085",
-          "author": null,
-          "description": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。网站运营者也应自检其使用的证书链，如果使用 ECC P-256 需联系 CA 机构或托管服务提供商进行更换。Google 还建议将服务器密钥从 ECDSA P-256 迁移到其它算法，鼓励采用混合式 ML-KEM 密钥协商机制 X25519MLKEM768，以加强针对新兴攻击的防御能力。Mozilla 也计划弃用 P-256，但采用的策略更谨慎，未设定强制性的最后期限。Mozilla 仍在权衡：是应将更强大的传统加密算法作为过渡方案，还是直接转向后量子加密方案。",
-          "link": "https://www.solidot.org/story?sid=86085",
-          "publishedOn": "2026-12-05T12:52:41.000Z",
-          "wordCount": 334,
-          "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86084",
-          "author": null,
-          "description": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国青少年用户推出了类似的调整。Meta 还同意对青少年用户实施多项其它调整，包括设置夜间停用时段以及更严格的屏幕使用时间限制。和解协议还包含一项不同寻常的条款：如果 TikTok、YouTube 和 Snap 也同意采取相同的限制措施，Meta 将进一步收紧部分限制。目前其它社交平台尚未采取类似行动。",
-          "link": "https://www.solidot.org/story?sid=86084",
-          "publishedOn": "2026-12-05T11:21:36.000Z",
-          "wordCount": 317,
-          "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
           "imageUrl": null
         }
       ]
