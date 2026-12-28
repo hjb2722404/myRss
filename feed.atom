@@ -2,10 +2,130 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hjb2722404.github.io/myRss/index.html</id>
     <title>my rss</title>
-    <updated>2026-12-27T08:10:15.650Z</updated>
+    <updated>2026-12-28T09:19:49.791Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hjb2722404.github.io/myRss/index.html"/>
     <link rel="self" href="https://hjb2722404.github.io/myRss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[自然网站因网络攻击下线四天]]></title>
+        <id>https://www.solidot.org/story?sid=86274</id>
+        <link href="https://www.solidot.org/story?sid=86274"/>
+        <updated>2026-12-28T07:53:26.000Z</updated>
+        <summary type="html"><![CDATA[全球第二大科研出版商施普林格·自然（Springer Nature）因重大网络攻击，已将其多个出版系统下线，科学期刊、研究论文的访问以及手稿提交服务中断。施普林格·自然 12 月 28 日发布声明称，目前还无法明确所有服务何时能够恢复，包括托管在数据中心和云端的服务仍将不可用。中断始于 12 月 24 日，此次故障影响了包括《自然》（Nature）、SpringerLink 和 BioMed Central 在内的主要出版平台，这些平台托管着全球众多顶级研究期刊。12 月 25 日，施普林格·自然在一份声明中表示，其内部团队正与外部网络安全专家合作，以确定事件范围，但未提供关于事件性质或服务恢复时间的详细信息。施普林格·自然表示，在调查继续进行期间，出于安全考虑已主动暂停了部分系统，并补充说，目前没有证据表明客户数据受到影响。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阻断一种蛋白质能显著增强免疫系统抗癌能力]]></title>
+        <id>https://www.solidot.org/story?sid=86273</id>
+        <link href="https://www.solidot.org/story?sid=86273"/>
+        <updated>2026-12-28T07:39:54.000Z</updated>
+        <summary type="html"><![CDATA[科学家发现通过阻断蛋白质 Ant2 能显著增强免疫系统 T 细胞的抗癌能力。T 细胞在免疫系统中发挥着核心作用，帮助识别并清除癌细胞在内的威胁。和其它活细胞一样，T 细胞依赖于代谢提供能量。研究人员发现，通过调控代谢过程能著增强 T 细胞的抗癌能力。通过抑制 Ant2 蛋白，研究人员干预了 T 细胞的能量代谢途径，迫使其采取另一种代谢策略。经过改造的免疫 T 细胞能维持更长时间的活性，增殖速度更快，且能更有效锁定并攻击癌细胞。这种转化不一定需要进行基因改造。药物可诱导代谢转变，为未来癌症疗法开发提供了一条更具实际应用前景的途径。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日本丙午年迷信如何在几十年后产生影响]]></title>
+        <id>https://www.solidot.org/story?sid=86272</id>
+        <link href="https://www.solidot.org/story?sid=86272"/>
+        <updated>2026-12-28T06:58:18.000Z</updated>
+        <summary type="html"><![CDATA[2026 年是丙午年，日本民间认为丙午年不吉利，当年出生的女性会给丈夫带来厄运。丙午年迷信可追溯到江户时代，至今仍然能产生巨大的影响。每逢丙午年，日本新生儿数量都会大幅下降，人们会为了避开这一诅咒而推迟生育。1906 年日本的新生儿数量下降了 4%，60 年后的 1966 年新生儿数量下降了惊人的 25%——这意味着当年的新生儿数量比前后年份少约 50-60 万人。这种迷信带来了一个意想不到的后果——因为新生儿数量大幅下降，当年出生的人上大学时会面临更低的竞争压力，他们普遍的教育水平会更高，教育水平和健康相关，因此他们的健康状况也会更好。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude 客户端包含类木马的功能]]></title>
+        <id>https://www.solidot.org/story?sid=86271</id>
+        <link href="https://www.solidot.org/story?sid=86271"/>
+        <updated>2026-12-28T06:24:26.000Z</updated>
+        <summary type="html"><![CDATA[对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、运行状态等相关的信息，甚至包括计算主窗口里 5 秒内发生了多少次键盘和鼠标事件。Anthropic 工程师 Addy Osmani 通过社交媒体回应了这一发现，声称是针对部分 Claude Desktop 账号进行的测试，目的是帮助识别违反其政策的账号农场以及转售 Claude 访问权限的账号。他表示该功能没有读取用户的聊天记录，该测试目前已经关闭。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时]]></title>
+        <id>https://www.appinn.com/epic-monument-valley-3-free/</id>
+        <link href="https://www.appinn.com/epic-monument-valley-3-free/"/>
+        <updated>2026-12-28T02:56:18.000Z</updated>
+        <summary type="html"><![CDATA[Epic 限时免费送出《纪念碑谷 3》Windows 电脑版，支持简体中文，包含《生命花园》扩展篇章，领取截止北京时间 12 月 29 日 0 点。]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[发现频道：10款大家发现的好评软件[2026年第52期]]]></title>
+        <id>https://www.appinn.com/faxian-top10-2652/</id>
+        <link href="https://www.appinn.com/faxian-top10-2652/"/>
+        <updated>2026-12-28T01:00:38.000Z</updated>
+        <summary type="html"><![CDATA[最近7日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ ViewRS 一个只有 16MB、双击秒开、不联网无广告的开源看图软件，内存占用只有 Windows 照片的 1/4。 适用平台：Windows、macOS、Linux 链接：https://meta.appin]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SHA-512 的 37 和 38 轮迭代可实现碰撞攻击]]></title>
+        <id>https://www.solidot.org/story?sid=86270</id>
+        <link href="https://www.solidot.org/story?sid=86270"/>
+        <updated>2026-12-27T13:06:12.000Z</updated>
+        <summary type="html"><![CDATA[SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Obsidian 发布 2026 年度用户调查：本地存储第一，Markdown 第二]]></title>
+        <id>https://www.appinn.com/obsidian-2026/</id>
+        <link href="https://www.appinn.com/obsidian-2026/"/>
+        <updated>2026-12-27T12:17:20.000Z</updated>
+        <summary type="html"><![CDATA[Obsidian 官方发布了2026 年度用户调查结果。 今年 10 月，Obsidian 问了大家平时用什么设备记笔记、装了多少个插件、有没有用上 AI。报告里一共展示了 3785 人的回答。 Obsidian 是一款用 Markdown 文件保存笔记的软件。问大家最喜欢 Obsidian 的什么]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[三省堂年度词是被 AI 超越的 Gyurareru]]></title>
+        <id>https://www.solidot.org/story?sid=86269</id>
+        <link href="https://www.solidot.org/story?sid=86269"/>
+        <updated>2026-12-27T12:07:29.000Z</updated>
+        <summary type="html"><![CDATA[日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲劳的 SNS-zukare，因长时间滑动屏幕而疲劳的 sukurōru-zukare，因 AI 而疲劳的 AI-zukare，等等。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[施乐打印机被认为能帮助抵御网络攻击而股价上涨]]></title>
+        <id>https://www.solidot.org/story?sid=86267</id>
+        <link href="https://www.solidot.org/story?sid=86267"/>
+        <updated>2026-12-27T10:33:06.000Z</updated>
+        <summary type="html"><![CDATA[对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 月 21 日，股价跌至 0.76 美元。到 2026 年 12 月 23 日，施乐的股价涨至 1.27 美元。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序]]></title>
+        <id>https://www.solidot.org/story?sid=86266</id>
+        <link href="https://www.solidot.org/story?sid=86266"/>
+        <updated>2026-12-27T09:47:53.000Z</updated>
+        <summary type="html"><![CDATA[流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。 VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。目前尚不清楚这第二个文件的具体用途。大部分安全软件目前尚未能正确识别该 .zip 文件为恶意程序。EZTV 不是近期唯一遭到攻击的下载站，Vimm’s Lair、Ziperto 等下载站都遭到了类似的攻击。攻击者被认为使用了自动化工具如 ARTEX。]]></summary>
+        <author>
+            <name>奇客Solidot–传递最新科技情报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[离谱，把 1MB 文件压成 5GB 的开源软件 Evihcra]]></title>
+        <id>https://www.appinn.com/evihcra/</id>
+        <link href="https://www.appinn.com/evihcra/"/>
+        <updated>2026-12-27T08:49:54.000Z</updated>
+        <summary type="html"><![CDATA[前几天有同学问我：为什么最近都没有那种没用软件推荐了？是啊，好久没推荐这可太没用了的软件了，今天它来了。 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据 这个工具是在没什么用，所以我用最简单的方式介绍它，一个 5MB 的图片文件，通过 Evihcra 压缩后，理论上可以得到一个5GB]]></summary>
+        <author>
+            <name>青小蛙</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[仓颉输入法发明人朱邦复去世，享年 89 岁]]></title>
         <id>https://www.solidot.org/story?sid=86264</id>
@@ -825,156 +945,6 @@ What’s !important Newsletter #24 originally handwritten and published with lov
         <summary type="html"><![CDATA[很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31 摄氏度。对大多数人而言，这会导致器官衰竭甚至死亡，但她却能反复恢复，且未留下任何并发症。她于 57 岁时因肺炎去世，肺炎与类冬眠综合征无关。尸检结果显示，患者下丘脑名为突触素（synaptophysin）的化学物质含量较低，冬眠动物也观察到类似的情况。研究团队正对她的基因组进行测序，以探究类冬眠综合征是否由基因突变引起。研究人员希望能掌握诱导人类进入冬眠状态的方法，帮助重症患者争取更多时间。]]></summary>
         <author>
             <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[思科 CVSS 10.0 防火墙高危漏洞正被利用]]></title>
-        <id>https://www.solidot.org/story?sid=86209</id>
-        <link href="https://www.solidot.org/story?sid=86209"/>
-        <updated>2026-12-18T15:46:54.000Z</updated>
-        <summary type="html"><![CDATA[思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0 的漏洞。漏洞允许未经身份验证的攻击者执行任意代码，目前正被利用。漏洞源于内部缓冲处理不当，攻击者可通过向受影响设备发送特制的 HTTP 请求利用该漏洞。成功利用漏洞后，攻击者能导致设备崩溃，从而造成拒绝服务（DoS）；也可能以 root 权限执行任意代码，导致受影响设备被完全控制。安全情报公司 Censys 称，目前在线的 ASA 和 FTD 主机逾 13.2 万台，但无法评估其中有多少台存在该漏洞。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[苹果限制账号换区]]></title>
-        <id>https://www.solidot.org/story?sid=86208</id>
-        <link href="https://www.solidot.org/story?sid=86208"/>
-        <updated>2026-12-18T15:36:26.000Z</updated>
-        <summary type="html"><![CDATA[苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使用你的 Apple 设备或 Apple 账户。要将国家或地区更改为中国大陆，你的 Apple 账户必须关联一个 +86 电话号码。验证码将发送至该号码。将国家或地区更改为中国大陆后，你必须等待 90 天才能再次更改你所在的地点。”]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星]]></title>
-        <id>https://www.appinn.com/immich/</id>
-        <link href="https://www.appinn.com/immich/"/>
-        <updated>2026-12-18T15:25:42.000Z</updated>
-        <summary type="html"><![CDATA[2026年12月18日，就在刚刚，开源、自托管照片管理工具 Immich 迎来了 4.0 大版本更新。距离 3.0 发布刚刚过去5个月。 Immich 是目前非常流行的 Google Photos 替代品，可以部署在自己的 NAS、家庭服务器上，实现手机照片自动备份、人脸识别、AI 智能搜索、地图相]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Linux Mint 27 释出]]></title>
-        <id>https://www.solidot.org/story?sid=86207</id>
-        <link href="https://www.solidot.org/story?sid=86207"/>
-        <updated>2026-12-18T15:22:47.000Z</updated>
-        <summary type="html"><![CDATA[代号为 Adrien 的 Linux Mint 27 释出，它是一个长期支持版本，将一直支持到 2031 年。主要变化包括：新日历应用 Clockenstein，一系列新的系统管理工具，恢复休眠模式，桌面环境 Cinnamon 6.8，等等。更多可查看官方公告。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】]]></title>
-        <id>https://www.appinn.com/dearmob-iphone-manager-26/</id>
-        <link href="https://www.appinn.com/dearmob-iphone-manager-26/"/>
-        <updated>2026-12-18T10:53:12.000Z</updated>
-        <summary type="html"><![CDATA[先说一个很多人都经历过的场景：iPhone手机弹出”存储空间不足”，你打开设置一看，照片和视频占了大头。想清理，舍不得删；想备份，iCloud免费只有5GB，升级要按月付费；用 Finder 或 iTunes 备份吧，速度慢、不能选择性备份，换个手机恢复还一堆限制。更别提有些]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[苹果进一步限制中国大陆 Apple 账户转区操作：双向 90 天冷却期]]></title>
-        <id>https://www.appinn.com/apple-account-china-region-change-90-days/</id>
-        <link href="https://www.appinn.com/apple-account-china-region-change-90-days/"/>
-        <updated>2026-12-18T09:11:32.000Z</updated>
-        <summary type="html"><![CDATA[苹果在 2026 年 12 月 15 日更新了 Apple 账户（原 Apple ID）的转区支持文档，宣布从 2027 年 1 月 21 日起，进一步限制中国大陆 Apple 账户的跨区操作。 如果你将 Apple 账户从中国大陆转至其他国家或地区，90 天内将无法转回中国大陆。 90 天冷却期]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[本周赛博领鸡蛋（12.18~12.24）：《沙石镇时光》《The Dark Meadow》]]></title>
-        <id>https://www.appinn.com/eggs-261218/</id>
-        <link href="https://www.appinn.com/eggs-261218/"/>
-        <updated>2026-12-18T08:44:18.000Z</updated>
-        <summary type="html"><![CDATA[本周赛博领鸡蛋 Epic 送出 2 款游戏：电脑端可领取《沙石镇时光 / My Time at Sandrock》；手机端可领取《The Dark Meadow》。 《沙石镇时光 / My Time at Sandrock》 玩家在荒漠小镇沙石镇接手一间工坊，通过采集资源、制作机器和设备来扩建工坊与]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想]]></title>
-        <id>https://www.solidot.org/story?sid=86206</id>
-        <link href="https://www.solidot.org/story?sid=86206"/>
-        <updated>2026-12-18T08:35:43.000Z</updated>
-        <summary type="html"><![CDATA[Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说汇成一份猜想集 Claude Conjectures，提供最高 1 亿美元的资金用于支持独立研究人员通过实验进行验证。每个获批项目将获得 12 万美元的初始资助资金，以及 10 万美元的 Claude 使用额度。研究人员如果能在六个月内公开分享其研究进展，有资格申请额外资金。相关猜想涵盖细菌、病毒、真菌、植物和动物等，部分猜想挑战了现有的生物学教科书。如 Claude 发现有证据显示部分生物体以五个或八个碱基为一组读取 DNA，而现有的理论认为 DNA 是以三个碱基一一组读取。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Windows 11 KB5135566 问题可能需要用户重新安装操作系统]]></title>
-        <id>https://www.solidot.org/story?sid=86205</id>
-        <link href="https://www.solidot.org/story?sid=86205"/>
-        <updated>2026-12-18T08:05:09.000Z</updated>
-        <summary type="html"><![CDATA[大量用户报告了 Windows 11 累积更新 KB5135566 安装失败返回错误码 0x800f081f 的问题。微软证实了该 bug，表示解决问题可能需要用户重新安装操作系统。该问题影响运行 Windows 11 24H2 及更高版本的设备。微软表示，受影响设备可以首先尝试通过 Windows Update 自动修复。如果无法通过自动修复解决问题，用户可能需要重新安装 Windows。微软表示它计划在未来的更新中修复该问题，但未给出具体时间表。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[10 月埋雷，12 月安全更新失败，微软建议用户重装系统[Windows 11]]]></title>
-        <id>https://www.appinn.com/windows-11-update-error-0x800f081f/</id>
-        <link href="https://www.appinn.com/windows-11-update-error-0x800f081f/"/>
-        <updated>2026-12-18T08:02:54.000Z</updated>
-        <summary type="html"><![CDATA[青小蛙表示也是第一次听微软说，建议重装系统的。 12 月 16 日，微软更新了 Windows 11 已知问题公告，确认今年 10 月份的一次系统更新，导致部分用户无法安装 12 月份的安全更新，甚至可能影响今后的系统更新。 如果自动修复失败，微软给出的解决方案是：重新安装 Windows 11。]]></summary>
-        <author>
-            <name>青小蛙</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案]]></title>
-        <id>https://www.solidot.org/story?sid=86204</id>
-        <link href="https://www.solidot.org/story?sid=86204"/>
-        <updated>2026-12-18T07:51:10.000Z</updated>
-        <summary type="html"><![CDATA[在南加州发生的一起涉及一辆大型半挂卡车的高速公路追捕行动中，警方查获了价值约 2 亿美元的被盗英伟达计算芯片。警方还发现了第二辆被盗卡车，有两人遭到逮捕。警方正在判断这起盗窃案是否属于一起更大规模犯罪计划的一部分，以及是否还有其他人涉案。被捕的两名嫌疑人分别是 25 岁的 Amrinder Singh 以及 36 岁的 Partap Rana Bhanu。由于英伟达芯片价格昂贵且供不应求，此类盗窃案频繁发生，警方为此成立了一个专门的工作组 Inland Empire Cargo Theft Task Force。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google 开始限制向非登陆用户展示搜索结果]]></title>
-        <id>https://www.solidot.org/story?sid=86202</id>
-        <link href="https://www.solidot.org/story?sid=86202"/>
-        <updated>2026-12-18T06:42:20.000Z</updated>
-        <summary type="html"><![CDATA[Google 开始对未登陆的桌面用户限制展示搜索结果，未登陆用户只能查看搜索结果的前三页，如果想要查看更多结果则需要登陆以验证是不是人类。此举被认为是遏制 Web 抓取行为。Google 的限制针对的是搜索结果的页数，而不是搜索结果数，直接点击第四页就会弹出登陆要求。无论是隐私模式还是访客模式，以及无论是 Chrome 还是 Mozilla Firefox，该限制都会触发。目前该限制只对桌面端启用，移动端尚未受影响。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[英国手语新增 100 个 AI 相关词汇]]></title>
-        <id>https://www.solidot.org/story?sid=86201</id>
-        <link href="https://www.solidot.org/story?sid=86201"/>
-        <updated>2026-12-18T06:04:08.000Z</updated>
-        <summary type="html"><![CDATA[英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新词汇。新增词汇有助于聋人群体参与探讨 AI 及其相关风险，更充分参与相关讨论。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[男子从电竞酒店盗窃逾 70 根内存条]]></title>
-        <id>https://www.solidot.org/story?sid=86200</id>
-        <link href="https://www.solidot.org/story?sid=86200"/>
-        <updated>2026-12-18T05:54:23.000Z</updated>
-        <summary type="html"><![CDATA[湖北宜城警方破获了一起盗窃电竞酒店电脑内存条案件。因为 AI 热导致内存短缺，目前市场上内存价格几乎称得上天价。报道称，宜城市公安局龙头派出所接到辖区某电竞酒店负责人报警，称店内多台电脑内存条被盗。接警后，民警立即赶赴现场核查。通过调取酒店后台记录，民警发现自 10 月 18 日起，这家电竞酒店多台电脑陆续出现异常。嫌疑人作案手段隐蔽，每次只拆下一根内存条，电脑仍能正常开机使用，导致其盗窃行为长期未被察觉。直至后台发出异常预警，电竞酒店才发现共有 44 台电脑的内存条被盗。办案民警随即梳理线索，发现一名男子多次在酒店开房入住，形迹可疑。经进一步追踪比对，民警迅速锁定嫌疑人信息。警方果断出击，将犯罪嫌疑人魏某抓获。到案后，魏某对其犯罪事实供认不讳。据犯罪嫌疑人交代，他在刷短视频时了解到当前二手内存条牟利空间大，遂心生贪念，动起了盗窃再转卖的歪脑筋。自今年 10 月以来，魏某先后在 3 家电竞酒店盗走电脑内存条 70 余根。除警方追回的 20 根电脑内存条外，其余电脑内存条均被魏某通过线上交易平台卖出，魏某从中非法获利 4 万余元。目前，魏某因涉嫌盗窃罪已被公安机关依法刑事拘留，案件正在进一步办理中。]]></summary>
-        <author>
-            <name>奇客Solidot–传递最新科技情报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome]]></title>
-        <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</id>
-        <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html"/>
-        <updated>2026-12-18T00:12:18.000Z</updated>
-        <summary type="html"><![CDATA[这里记录每周值得分享的科技内容，周五发布。...]]></summary>
-        <author>
-            <name>阮一峰的网络日志</name>
         </author>
     </entry>
     <entry>
