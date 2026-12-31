@@ -12,6 +12,46 @@
       "siteUrl": "https://www.appinn.com",
       "articles": [
         {
+          "id": "https://www.appinn.com/shadow-library-uptime-monitor/",
+          "author": "青小蛙",
+          "description": "在安娜的档案关闭之后，遇到了一个新的问题：如何追踪影子图书馆的状态？ 他们还活着？还是已经挂了很久了？ 这个时候，有一个专门的网站：Shadow Library Uptime Monitor，就看这一件事。 官网：SLUM 这是个简单的在线监控网站，目前监控了8家影子图书馆： 安娜的档案（Anna’",
+          "link": "https://www.appinn.com/shadow-library-uptime-monitor/",
+          "publishedOn": "2026-12-31T08:03:52.000Z",
+          "wordCount": 2561,
+          "title": "影子图书馆追踪：安娜的档案、Z-Library、Sci-Hub 等",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-15_30_54.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/ai-cryptography-p256-ed25519-migration/",
+          "author": "青小蛙",
+          "description": "加密算法可能被 AI 破解这件事，有新进展了。 12 月 30 日，美国国家安全局（NSA）网站发布了《美国政府关于后量子密码学的后续联合声明》 这一次，终于有了具体的算法名单。 P-256 在列，Ed25519 在列 还记得 12 月初，Google 突然宣布，明年 3 月 15 日起，Chrom",
+          "link": "https://www.appinn.com/ai-cryptography-p256-ed25519-migration/",
+          "publishedOn": "2026-12-31T04:00:33.000Z",
+          "wordCount": 2782,
+          "title": "AI 到底破解了什么？P-256、Ed25519 等加密算法首次被点名，敦促尽快迁移",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C8831E697A5-11_52_47.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/eggs-christmas-2026/",
+          "author": "青小蛙",
+          "description": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年 12 月 31 日。电脑端每日限免：《蟹蟹寻宝奇遇》；Epic 额外限免 2 款游戏及 1 个 DL",
+          "link": "https://www.appinn.com/eggs-christmas-2026/",
+          "publishedOn": "2026-12-31T00:52:47.000Z",
+          "wordCount": 2871,
+          "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月31日",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/eggs-christmas-2026-frog-cover.jpg"
+        },
+        {
+          "id": "https://www.appinn.com/glibc-cve-2026-136270/",
+          "author": "青小蛙",
+          "description": "昨天，安全研究团队 Wakefield 公布了一个 Linux 高危漏洞（CVE-2026-136270），普通用户有可能在不知道 root 密码的情况下，直接获得系统最高权限。 漏洞出现在 Linux 最基础的组件之一 glibc 中，相关代码最早可以追溯到 1999 年。 但，慌啥子嘛，不慌！",
+          "link": "https://www.appinn.com/glibc-cve-2026-136270/",
+          "publishedOn": "2026-12-30T09:04:44.000Z",
+          "wordCount": 3105,
+          "title": "glibc 曝出潜伏 26 年的漏洞，我的 5 套 Linux 系统竟然都已修复完成｜CVE-2026-136270",
+          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/glibc-E6BD9CE4BC8F-26-E5B9B4E79A84E8A382E79795.jpg"
+        },
+        {
           "id": "https://www.appinn.com/maskable/",
           "author": "青小蛙",
           "description": "在分享微信聊天截图之前，隐去大家的头像和姓名，是保护隐私的小技巧。但问题也很明显：所有人的头像都被模糊了，你就没有办法区分同一个人说的话了，有时候还会引起误会。 这里有一种新的打码方式：自动为微信聊天截图里的每个人换上专属头像，无论同一个人出现多少次，替换后的头像始终一致。 就像这样： 左侧是未打码",
@@ -280,46 +320,6 @@
           "wordCount": 2578,
           "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
           "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/E8B0B7E6AD8C-Antigravity-E6898BE69CBAE78988E6ADA3E5BC8FE58F91E5B883.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/idyoma/",
-          "author": "青小蛙",
-          "description": "Idyoma 是一款语言交换应用。比如你想学英语，恰好有一位英国人想学中文，那么你们就可以互相当老师，聊聊天，顺便练习口语。 12 月 21 日至 22 日，原价 99.99 美元的终身高级会员限时免费。青小蛙已经领到了。 语言交换界的 Tinder 有网友这样形容 Idyoma，因为它采用了左右滑",
-          "link": "https://www.appinn.com/idyoma/",
-          "publishedOn": "2026-12-21T14:40:47.000Z",
-          "wordCount": 2550,
-          "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/idyoma-lifetime-premium-2026.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
-          "author": "青小蛙",
-          "description": "2026 年 12 月 17 日，Broadcom 发布了两款免费虚拟机软件 VMware Workstation Pro（Windows、Linux）和 VMware Fusion Pro（macOS）的 26H2 版本，此次新增功能较少，主要集中在操作系统兼容性、安全修复和稳定性改进。@Appi",
-          "link": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
-          "publishedOn": "2026-12-21T09:22:29.000Z",
-          "wordCount": 2712,
-          "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/VMware-26H2E8999AE68B9FE69CBAE5AE89E585A8E69BB4E696B0.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/astigmo-astigmatism-coding-font/",
-          "author": "青小蛙",
-          "description": "程序员 Andrew Healey 有一个特别的工作习惯：侧躺在沙发旁，歪着笔记本电脑写代码。 这个姿势有一个问题，不方便戴眼镜。而 Andrew 恰好患有轻度散光，不戴眼镜长时间阅读代码，眼睛就容易疲劳。 于是，他用 AI 为自己的眼睛定制了一款编程字体，名叫 Astigmo，看起来歪歪扭扭的：",
-          "link": "https://www.appinn.com/astigmo-astigmatism-coding-font/",
-          "publishedOn": "2026-12-21T08:37:10.000Z",
-          "wordCount": 2655,
-          "title": "眼睛有散光，看不清代码？一位程序员给自己定制了一款散光专用字体：Astigmo",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/12/E695A3E58589E5AD97E4BD93E4B88EE7A88BE5BA8FE59198E6B299E58F91E68F92E794BB.jpg"
-        },
-        {
-          "id": "https://www.appinn.com/faxian-top10-2651/",
-          "author": "青小蛙",
-          "description": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 看电视·长辈版（TvBox 适老化改造版 / watch-tv） 一款专为中老年人定制的 TvBox 电视 TV 长辈版，历经上百次迭代优化，字大、按钮大、按不迷路，开机即看，让爸妈自己就能看得清、用得顺。 适",
-          "link": "https://www.appinn.com/faxian-top10-2651/",
-          "publishedOn": "2026-12-21T01:02:11.000Z",
-          "wordCount": 2592,
-          "title": "发现频道：10款大家发现的好评软件[2026年第51期]",
-          "imageUrl": "https://www.appinn.com/wp-content/uploads/2026/01/Copy-of-appinn-homework-16.jpg"
         }
       ]
     },
@@ -371,16 +371,6 @@
           "wordCount": 1411,
           "title": "苍天有眼，困扰了十几年的iOS键盘fixed定位问题终于有解了",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.zhangxinxu.com/wordpress/?p=12544",
-          "author": "张 鑫旭",
-          "description": "Observer家族又添老六新成员，乃PressureObserver，可以用来监控CPU压力，这在高计算高渲染Web场景下，对提升用户体验帮助很大。",
-          "link": "https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/",
-          "publishedOn": "2026-12-21T11:48:51.000Z",
-          "wordCount": null,
-          "title": "Observer家族新成员之CPU压力监测PressureObserver",
-          "imageUrl": null
         }
       ]
     },
@@ -389,6 +379,86 @@
       "feedUrl": "https://www.solidot.org/index.rss",
       "siteUrl": "https://www.solidot.org",
       "articles": [
+        {
+          "id": "https://www.solidot.org/story?sid=86303",
+          "author": null,
+          "description": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的高层得知 SpaceX 工程师的行为程度时，他们向 SpaceX 的领导层提出了投诉。随后 SpaceX 切断了其员工的访问权限，特斯拉员工也随之失去了访问权限。SpaceX 还叫停了涉及数百名员工利用 Anthropic 的 AI 训练 Grok 的项目。一年多来，SpaceX 一直在使用 Anthropic 的模型改进 Grok，每当 Anthropic 切断其访问权限时，SpaceX 就会寻找新的变通方法。这种拉锯战表明，尽管科技公司彼此之间已形成深度依赖，但为了在 AI 竞赛中保持竞争力，它们仍不惜代价。",
+          "link": "https://www.solidot.org/story?sid=86303",
+          "publishedOn": "2026-12-31T07:14:19.000Z",
+          "wordCount": 339,
+          "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86302",
+          "author": null,
+          "description": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版本相同的引擎，使用 Direct3D 页面渲染，GPU 视频解码，在沙盒环境运行网页内容。它还集成了拼写检查、媒体控制等 Windows 系统服务。该版本只支持 x64 PC。",
+          "link": "https://www.solidot.org/story?sid=86302",
+          "publishedOn": "2026-12-31T06:30:42.000Z",
+          "wordCount": 325,
+          "title": "新浏览器 Ladybird 释出首个 Windows 版本",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86301",
+          "author": null,
+          "description": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不足地球的 15 倍，意味着其庞大的大气层最终可能会完全蒸发殆尽，仅剩一个致密的岩石内核。",
+          "link": "https://www.solidot.org/story?sid=86301",
+          "publishedOn": "2026-12-30T16:01:27.000Z",
+          "wordCount": 311,
+          "title": "哈勃发现一颗正被母星磁虹吸的行星",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86300",
+          "author": null,
+          "description": "SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 288 颗绕月球运行的卫星以及 317 颗位于地月空间之间的卫星。申请文件未披露 Lunarlink 的预计成本或融资方案。SpaceX 表示，Lunarlink 有望在未来几年内降低月球探测任务的成本。",
+          "link": "https://www.solidot.org/story?sid=86300",
+          "publishedOn": "2026-12-30T15:40:32.000Z",
+          "wordCount": 311,
+          "title": "SpaceX 计划建造月球通信网络",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86299",
+          "author": null,
+          "description": "7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛，菲律宾海板块正在此处向欧亚板块下方俯冲。地震产生的地震波撼动整座岛屿，数百栋建筑被毁，39 人遇难。超过 120 万人感受到强烈震动，部分震感远传至韩国。日本东京大学的研究人员拿到了当地居民的监控录像，这也是首次同时拍到地震造成的地表破裂以及伴随而来的震动，让人们能够以前所未有的视角，观察断层破裂附近地震是如何发生的。视频中可见，地表破裂造成土体水平位移约 1.5 米、垂直位移约 1 米。研究人员仔细分析了这段录像、地震监测记录以及野外调查数据，识别出两波独立的震动脉冲。第一波由地下断层破裂引发，持续约 1 秒；数秒之后，破裂抵达地表，触发第二波强烈震动。两则地震视频可从论文支持信息中下载。",
+          "link": "https://www.solidot.org/story?sid=86299",
+          "publishedOn": "2026-12-30T10:31:22.000Z",
+          "wordCount": 299,
+          "title": "监控视频拍到熊本地震断层破裂瞬间",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86298",
+          "author": null,
+          "description": "期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超过五天之后恢复了上线。随着最后检查工作的完成，平台其他功能也将陆续恢复。此外，其科研论文的出版将于本周恢复；有关新提交的稿件，将在未来几天提供情况更新。其网络安全团队仍在外部专家的支持下继续调查此次事件。这次网络安全事件发生后，施普林格·自然采取了预防性措施，暂时关闭了相关系统和平台，以保护数据和科研信息安全。目前，没有证据表明科研记录受到了影响。",
+          "link": "https://www.solidot.org/story?sid=86298",
+          "publishedOn": "2026-12-30T10:10:56.000Z",
+          "wordCount": 292,
+          "title": "自然网站恢复上线",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86297",
+          "author": null,
+          "description": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerberg）挑选出来去领导该公司的 AI 实验室 Meta Superintelligence Labs。他在会上反复强调，AI 作为一种技术将取代人类劳动者，可能会对社会造成伤害。“我们将意识到，AI 在赚钱上显然比我们更强。我们简直是蠢货。人类太蠢了。在做生意上 AI 绝对会比人类更胜一筹。”他表示加入 Meta 是因为该公司属于少数几家将掌控全球经济的 AI 实验室之一。他称自己有“不祥的预感”：少数科技巨头将变成一个虹吸管，一点点掏空整个人类社会与经济，就像在吸食骨髓。与其在事后变成一具枯骨，不如加入参与这一人类历史事件。他认为，AI 所创造的巨大财富将促使各国政府转型为福利国家。而在由 AI 主导的社会中，全球民众需要寻找新的方式去确立自身在社会中的价值与地位。在《纽约时报》的报道发表之后，汪滔在社交媒体上为其言论致歉，表示自己是在一个小型私密场合受邀探讨关于 AI 未来的激进设想，《纽约时报》所引用的内容是断章取义。作为 Meta 的首席 AI 官他非常重视 AI 所带来的风险。",
+          "link": "https://www.solidot.org/story?sid=86297",
+          "publishedOn": "2026-12-30T10:01:12.000Z",
+          "wordCount": 330,
+          "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.solidot.org/story?sid=86296",
+          "author": null,
+          "description": "日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量太少，读取太耗时间。原昌宏从 1992 年起花了两年时间去开发一种全新的二维码。为了能快速读取二维码，首先需要让读取设备知道二维码位于何处。他设想添加标记去指示二维码的位置，方法是寻找一种在常规印刷品中极少出现的比例。在分析了收集的大量印刷品之后，他的团队发现了一个罕见的黑白黑白黑宽度比例——1:1:3:1:1。他使用类似围棋棋盘布局的方法去平衡黑白区域的分布，以及受围棋对弈设计出畸变校正功能。1994 年二维码诞生了。条形码仅能容纳约 20 位数字信息，而二维码则最多可容纳 7089 位数字，或约 1800 个汉字。日本电装公司没有对二维码收取专利费，而是希望通过普及二维码推动其读取设备的销售。",
+          "link": "https://www.solidot.org/story?sid=86296",
+          "publishedOn": "2026-12-30T09:08:11.000Z",
+          "wordCount": 307,
+          "title": "原昌宏从围棋中获得 QR 码的灵感",
+          "imageUrl": null
+        },
         {
           "id": "https://www.solidot.org/story?sid=86295",
           "author": null,
@@ -1027,106 +1097,6 @@
           "publishedOn": "2026-12-22T06:15:02.000Z",
           "wordCount": 293,
           "title": "2026 年度汉字是“智”",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86226",
-          "author": null,
-          "description": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP)服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；等等。",
-          "link": "https://www.solidot.org/story?sid=86226",
-          "publishedOn": "2026-12-21T16:27:57.000Z",
-          "wordCount": 320,
-          "title": "darktable 5.8.0 释出",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86225",
-          "author": null,
-          "description": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。JFTC 称数千万台 iPhone 和 Android 设备曾向用户弹出选择界面，要求其设定默认浏览器或搜索引擎。2026 年 9 月，该机构对约 4000 名智能手机用户进行了调查。报告分别统计了完成选择的用户情况，结果显示切换率约为 4%。",
-          "link": "https://www.solidot.org/story?sid=86225",
-          "publishedOn": "2026-12-21T15:15:40.000Z",
-          "wordCount": 324,
-          "title": "日本智能手机竞争法生效一年之后佣金下降",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86224",
-          "author": null,
-          "description": "AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。研究人员抽样分析了 16,000 篇论文的 50 万条引用，发现在 2026 年 9 月错误率为每 100 条引用出现 0.51 个错误，与 AI 时代前的水平差不多。与此同时，使用 AI 辅助完成论文的作者则越来越多。",
-          "link": "https://www.solidot.org/story?sid=86224",
-          "publishedOn": "2026-12-21T14:38:31.000Z",
-          "wordCount": 323,
-          "title": "AI 辅助论文中的引用错误在 2026 年显著减少",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86223",
-          "author": null,
-          "description": "Meta 宣布了名为 Interests 的功能，允许其 AI 工具 Muse 与 Meta 旗下的应用如 Instagram 和 Facebook 共享用户的兴趣，此举有助于个性化用户体验，为用户呈现更优质的内容，包括更相关的广告和购物推荐。也就是 Meta 要监视用户的 Muse 会话来精准广告投放。该功能对现有用户默认关闭，但对新用户默认启用。Meta 表示用户可以浏览、编辑其兴趣的摘要。",
-          "link": "https://www.solidot.org/story?sid=86223",
-          "publishedOn": "2026-12-21T14:20:49.000Z",
-          "wordCount": 314,
-          "title": "Meta 将监视 Muse 用户的会话",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86222",
-          "author": null,
-          "description": "为解决网络攻击风险，孟加拉国银行 Sonali Bank、Agrani Bank、Rupali Bank、Bangladesh Development Bank (BDBL)、City Bank、United Commercial Bank (UCB)、Prime Bank、Dutch-Bangla Bank、Eastern Bank、BRAC Bank 以及 Bank Asia 暂停或限制其网银服务。Sonali Bank 于 12 月 17 日发布指令，宣布暂停所有与在线支付相关的服务，要求相关负责人及部门在处理支付交易及相关业务时，采取必要的预防措施。Agrani Bank 在发给其它银行的一份指令中要求，对于 12 月 20 日提交清算的、由该行开出的所有常规金额支票，应执行停止支付指令。据报道，BDBL 银行至少有 6 个客户账户遭到网络攻击，其中一个账户被盗取了 100 万孟加拉塔卡，相当于 8000 美元。",
-          "link": "https://www.solidot.org/story?sid=86222",
-          "publishedOn": "2026-12-21T14:10:31.000Z",
-          "wordCount": 322,
-          "title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86221",
-          "author": null,
-          "description": "密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。攻击者随后利用 SSH 连接从其个人 PC 渗透到办公用的 Linux 机器。而这台 Linux PC 缺乏安全防护工具。在窃取了这名开发者的 GitHub 身份令牌之后，攻击者于 11 月 17 日下载私有库代码。两天后成功将恶意代码部署到生产环境。恶意代码在生产环境中运行了 24 分钟，随后 1Password 回滚了受影响的后端服务。在此时间内入侵者窃取了客户姓名、电子邮件地址、账户元数据，以及部分用于账户恢复和邀请邮件中的令牌。1Password 表示未发现密码库被访问或下载的证据，而被窃取的数据无法单独用于访问客户账户。作为对这次安全事件的回应，1Password 宣布将移除公司内部使用的所有 Linux 设备。",
-          "link": "https://www.solidot.org/story?sid=86221",
-          "publishedOn": "2026-12-21T12:40:15.000Z",
-          "wordCount": 339,
-          "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86220",
-          "author": null,
-          "description": "中国向 WHO 通报了三例中东呼吸综合征病例（MERS-CoV）感染确诊病例，其中一例死亡。三例病例均在新疆乌鲁木齐确诊，是中国自 2015 年以来首次报告的中东呼吸综合征病例。三名患者的年龄均超过 50 岁，患有基础疾病。中东呼吸综合征是一种由中东呼吸综合征冠状病毒引起的病毒性呼吸道疾病，2012 年在沙特阿拉伯和约旦首次发现。典型的中东呼吸综合征症状包括发烧、咳嗽和呼吸急促，通常会导致肺炎。大约 70% 的新型或新出现病原体来自动物，包括可以在骆驼和人类之间传播的中东呼吸综合征冠状病毒。三名感染者均未报告曾接触中东呼吸综合征患者、骆驼或骆驼相关产品。一名 79 岁女子因严重基础性疾病和出现多种严重并发症，经抢救无效死亡。乌鲁木齐市于 11 月 30 日起全面排查风险、强化监测评估、开展流行病学调查、落实预检分诊等工作，截至目前无新增病例，所有密切接触者健康监测均无异常。",
-          "link": "https://www.solidot.org/story?sid=86220",
-          "publishedOn": "2026-12-21T09:54:39.000Z",
-          "wordCount": 308,
-          "title": "中国向 WHO 通报中东呼吸综合征病例",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86219",
-          "author": null,
-          "description": "运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。姓名约有 26 万条，电子邮箱地址约有 12 万条。信用卡号码为 547 条，但安全码和有效期未外泄。护照号码为 169 条，不包括面部照片。银行账户号码为 582 条。该公司 16 日发现非法访问后，关闭了服务器并阻断异常通信。公司表示将逐一联系受影响的顾客。",
-          "link": "https://www.solidot.org/story?sid=86219",
-          "publishedOn": "2026-12-21T09:28:02.000Z",
-          "wordCount": 308,
-          "title": "逾 74 万唐吉诃德客户信息泄漏",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86218",
-          "author": null,
-          "description": "MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。这项研究首次利用卫星观测数据量化了 AI 数据中心的排放量。Colossus 2 于 2026 年 1 月投入运营，主要依靠安装在拖车上的临时天然气轮机供电。研究团队对比了该设施启用前后的卫星观测数据，利用现有发电厂的测量数据对估算结果进行了校准。结果十分显著。设施投入运营后，排放量持续上升，平均每小时氮氧化物排放量达到约 870 公斤。8 月的估算值最高达到每小时 1250 公斤。氮氧化物（NOx）会促成雾霾和近地面臭氧的形成，加剧酸雨，并可能导致呼吸系统和心血管疾病恶化。",
-          "link": "https://www.solidot.org/story?sid=86218",
-          "publishedOn": "2026-12-21T08:30:33.000Z",
-          "wordCount": 317,
-          "title": "MIT 研究显示能从太空监视 AI 数据中心的污染排放",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.solidot.org/story?sid=86217",
-          "author": null,
-          "description": "Linus Torvalds 在内核邮件列表上宣布释出 Linux 7.4。该版本创下了多个记录：包含了来自近 3,500 名贡献者的近 24,000 个非合并变更集，其中逾千开发者是首次贡献。主要新特性包括：io_uring 支持通过 DMA-BUF 接口和块设备交换数据，允许利用 io_uring 将数据直接从 GPU 发送到块设备，无需将任何数据复制到主内存，对 AI 等领域有应用价值；AMD GPU 默认启用 HDMI 2.1；close_range()新选项；sched-ext 调度器支持惰性抢占和代理执行，虚拟机调度支持偷时（steal-time）机制；改进 BPF 程序的循环验证；TCP ROCCET 拥塞控制算法；等等。更多可访问 KernelNewbies 7.4 页面。",
-          "link": "https://www.solidot.org/story?sid=86217",
-          "publishedOn": "2026-12-21T08:03:55.000Z",
-          "wordCount": 322,
-          "title": "Linux 7.4 释出",
           "imageUrl": null
         }
       ]
